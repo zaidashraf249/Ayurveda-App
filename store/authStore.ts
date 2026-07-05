@@ -1,11 +1,38 @@
 import { create } from 'zustand';
+import { persist, createJSONStorage, StateStorage } from 'zustand/middleware';
+import { storage } from '../core/storage/mmkv';
 
 interface AuthState {
   isLoggedIn: boolean;
-  setLoggedIn: (status: boolean) => void;
+  token: string | null;
+  login: (token: string) => void;
+  logout: () => void;
 }
 
-export const useAuthStore = create<AuthState>((set) => ({
-  isLoggedIn: false, // Default to false for auth flow
-  setLoggedIn: (status) => set({ isLoggedIn: status }),
-}));
+const zustandStorage: StateStorage = {
+  setItem: (name, value) => {
+    return storage.set(name, value);
+  },
+  getItem: (name) => {
+    const value = storage.getString(name);
+    return value ?? null;
+  },
+  removeItem: (name) => {
+    return storage.delete(name);
+  },
+};
+
+export const useAuthStore = create<AuthState>()(
+  persist(
+    (set) => ({
+      isLoggedIn: false,
+      token: null,
+      login: (token) => set({ isLoggedIn: true, token }),
+      logout: () => set({ isLoggedIn: false, token: null }),
+    }),
+    {
+      name: 'auth-storage',
+      storage: createJSONStorage(() => zustandStorage),
+    }
+  )
+);

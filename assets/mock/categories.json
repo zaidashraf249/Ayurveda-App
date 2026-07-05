@@ -1,0 +1,92 @@
+[
+  {
+    "id": "CAT001",
+    "name": "Ayurvedic Medicines",
+    "slug": "ayurvedic-medicines",
+    "image": "https://images.unsplash.com/photo-1512069772995-ec65ed45afd6"
+  },
+  {
+    "id": "CAT002",
+    "name": "Tablets",
+    "slug": "tablets",
+    "image": "https://images.unsplash.com/photo-1587854692152-cbe660dbde88"
+  },
+  {
+    "id": "CAT003",
+    "name": "Capsules",
+    "slug": "capsules",
+    "image": "https://images.unsplash.com/photo-1628771065518-0d82f1938462"
+  },
+  {
+    "id": "CAT004",
+    "name": "Syrups",
+    "slug": "syrups",
+    "image": "https://images.unsplash.com/photo-1607619056574-7b8d3ee536b2"
+  },
+  {
+    "id": "CAT005",
+    "name": "Oils",
+    "slug": "oils",
+    "image": "https://images.unsplash.com/photo-1608571423902-eed4a5ad8108"
+  },
+  {
+    "id": "CAT006",
+    "name": "Powders",
+    "slug": "powders",
+    "image": "https://images.unsplash.com/photo-1615486363972-f79e5d7c2f8a"
+  },
+  {
+    "id": "CAT007",
+    "name": "Churna",
+    "slug": "churna",
+    "image": "https://images.unsplash.com/photo-1515377905703-c4788e51af15"
+  },
+  {
+    "id": "CAT008",
+    "name": "Ashwagandha",
+    "slug": "ashwagandha",
+    "image": "https://images.unsplash.com/photo-1514996937319-344454492b37"
+  },
+  {
+    "id": "CAT009",
+    "name": "Immunity",
+    "slug": "immunity",
+    "image": "https://images.unsplash.com/photo-1505576399279-565b52d4ac71"
+  },
+  {
+    "id": "CAT010",
+    "name": "Diabetes Care",
+    "slug": "diabetes-care",
+    "image": "https://images.unsplash.com/photo-1576091160550-2173dba999ef"
+  },
+  {
+    "id": "CAT011",
+    "name": "Digestive Care",
+    "slug": "digestive-care",
+    "image": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd"
+  },
+  {
+    "id": "CAT012",
+    "name": "Skin Care",
+    "slug": "skin-care",
+    "image": "https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9"
+  },
+  {
+    "id": "CAT013",
+    "name": "Hair Care",
+    "slug": "hair-care",
+    "image": "https://images.unsplash.com/photo-1524504388940-b1c1722653e1"
+  },
+  {
+    "id": "CAT014",
+    "name": "Women's Health",
+    "slug": "womens-health",
+    "image": "https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2"
+  },
+  {
+    "id": "CAT015",
+    "name": "Baby Care",
+    "slug": "baby-care",
+    "image": "https://images.unsplash.com/photo-1515488042361-ee00e0ddd4e4"
+  }
+]

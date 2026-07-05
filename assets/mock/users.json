@@ -1,0 +1,64 @@
+[
+  {
+    "id": "USR001",
+    "firstName": "Siddharth",
+    "lastName": "Sharma",
+    "email": "siddharth@example.com",
+    "phone": "+91 9876543210",
+    "profileImage": "https://i.pravatar.cc/150?img=47",
+    "dateOfBirth": "1995-08-15",
+    "gender": "Male",
+    "premiumMember": true,
+    "prakriti": "Vata-Pitta",
+    "wellnessScore": 85,
+    "streakDays": 12,
+    "bloodGroup": "O+",
+    "heightCm": 178,
+    "weightKg": 75,
+    "allergies": ["Peanuts", "Dust"],
+    "chronicConditions": ["Mild Asthma"],
+    "savedAddresses": [
+      {
+        "id": "ADDR1",
+        "type": "Home",
+        "street": "123 Ayurvedic Marg",
+        "city": "Mumbai",
+        "state": "Maharashtra",
+        "zipCode": "400001",
+        "isDefault": true
+      }
+    ],
+    "savedDoctors": ["DOC001", "DOC005", "DOC012"]
+  },
+  {
+    "id": "USR002",
+    "firstName": "Ananya",
+    "lastName": "Desai",
+    "email": "ananya@example.com",
+    "phone": "+91 9123456789",
+    "profileImage": "https://i.pravatar.cc/150?img=32",
+    "dateOfBirth": "1998-03-22",
+    "gender": "Female",
+    "premiumMember": false,
+    "prakriti": "Kapha",
+    "wellnessScore": 92,
+    "streakDays": 45,
+    "bloodGroup": "B+",
+    "heightCm": 165,
+    "weightKg": 60,
+    "allergies": [],
+    "chronicConditions": [],
+    "savedAddresses": [
+      {
+        "id": "ADDR2",
+        "type": "Work",
+        "street": "45 Tech Park",
+        "city": "Bengaluru",
+        "state": "Karnataka",
+        "zipCode": "560001",
+        "isDefault": true
+      }
+    ],
+    "savedDoctors": ["DOC003"]
+  }
+]

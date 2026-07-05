@@ -1,25 +1,21 @@
 import React from 'react';
 import { createNativeStackNavigator } from '@react-navigation/native-stack';
-import { View, Text, StyleSheet } from 'react-native';
+import { HealthRecordsStackParamList } from '../types';
+import { HealthRecordsListScreen } from '../../modules/health-records/presentation/screens/HealthRecordsListScreen';
 
-const Stack = createNativeStackNavigator();
-
-const DummyScreen = ({ route }: any) => (
-  <View style={styles.container}>
-    <Text>{route.name} Screen</Text>
-  </View>
-);
-
-const styles = StyleSheet.create({
-  container: {
-    flex: 1,
-    justifyContent: 'center',
-    alignItems: 'center',
-  },
-});
+const Stack = createNativeStackNavigator<HealthRecordsStackParamList>();
 
 export const HealthRecordsStack = () => (
-  <Stack.Navigator>
-    <Stack.Screen name="Timeline" component={DummyScreen} />
+  <Stack.Navigator
+    screenOptions={{
+      headerShown: true,
+      headerTitleAlign: 'center',
+    }}
+  >
+    <Stack.Screen 
+      name="RecordsList" 
+      component={HealthRecordsListScreen} 
+      options={{ title: 'Health Records' }}
+    />
   </Stack.Navigator>
 );

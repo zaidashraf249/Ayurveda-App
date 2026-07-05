@@ -1,0 +1,385 @@
+[
+  {
+    "id": "DOC001",
+    "firstName": "Meera",
+    "lastName": "Sharma",
+    "profileImage": "https://i.pravatar.cc/300?img=45",
+    "specialization": "Skin Care",
+    "experienceYears": 14,
+    "rating": 4.9,
+    "reviewsCount": 286,
+    "consultationFee": 699,
+    "aboutText": "Expert Ayurvedic dermatologist specializing in chronic skin conditions.",
+    "qualifications": [
+      "BAMS",
+      "MD Ayurveda"
+    ],
+    "languages": [
+      "Hindi",
+      "English"
+    ],
+    "slots": [
+      "09:00 AM",
+      "10:30 AM",
+      "02:00 PM",
+      "04:30 PM"
+    ]
+  },
+  {
+    "id": "DOC002",
+    "firstName": "Rohit",
+    "lastName": "Verma",
+    "profileImage": "https://i.pravatar.cc/300?img=12",
+    "specialization": "Digestive Health",
+    "experienceYears": 11,
+    "rating": 4.8,
+    "reviewsCount": 214,
+    "consultationFee": 599,
+    "aboutText": "Specialist in gut health and Panchakarma therapies.",
+    "qualifications": [
+      "BAMS"
+    ],
+    "languages": [
+      "Hindi",
+      "English"
+    ],
+    "slots": [
+      "09:00 AM",
+      "10:30 AM",
+      "02:00 PM",
+      "04:30 PM"
+    ]
+  },
+  {
+    "id": "DOC003",
+    "firstName": "Priya",
+    "lastName": "Patel",
+    "profileImage": "https://i.pravatar.cc/300?img=47",
+    "specialization": "Women's Health",
+    "experienceYears": 9,
+    "rating": 4.7,
+    "reviewsCount": 167,
+    "consultationFee": 649,
+    "aboutText": "Focuses on hormonal balance and fertility.",
+    "qualifications": [
+      "BAMS",
+      "MS Ayurveda"
+    ],
+    "languages": [
+      "Hindi",
+      "Gujarati",
+      "English"
+    ],
+    "slots": [
+      "09:00 AM",
+      "10:30 AM",
+      "02:00 PM",
+      "04:30 PM"
+    ]
+  },
+  {
+    "id": "DOC004",
+    "firstName": "Ankit",
+    "lastName": "Joshi",
+    "profileImage": "https://i.pravatar.cc/300?img=15",
+    "specialization": "Diabetes Care",
+    "experienceYears": 15,
+    "rating": 4.9,
+    "reviewsCount": 341,
+    "consultationFee": 799,
+    "aboutText": "Ayurvedic diabetes management specialist.",
+    "qualifications": [
+      "BAMS"
+    ],
+    "languages": [
+      "Hindi",
+      "English"
+    ],
+    "slots": [
+      "09:00 AM",
+      "10:30 AM",
+      "02:00 PM",
+      "04:30 PM"
+    ]
+  },
+  {
+    "id": "DOC005",
+    "firstName": "Neha",
+    "lastName": "Singh",
+    "profileImage": "https://i.pravatar.cc/300?img=32",
+    "specialization": "Hair Care",
+    "experienceYears": 8,
+    "rating": 4.6,
+    "reviewsCount": 129,
+    "consultationFee": 499,
+    "aboutText": "Hair fall and scalp treatment expert.",
+    "qualifications": [
+      "BAMS"
+    ],
+    "languages": [
+      "Hindi",
+      "English"
+    ],
+    "slots": [
+      "09:00 AM",
+      "10:30 AM",
+      "02:00 PM",
+      "04:30 PM"
+    ]
+  },
+  {
+    "id": "DOC006",
+    "firstName": "Arjun",
+    "lastName": "Kulkarni",
+    "profileImage": "https://i.pravatar.cc/300?img=68",
+    "specialization": "Joint Pain",
+    "experienceYears": 13,
+    "rating": 4.8,
+    "reviewsCount": 203,
+    "consultationFee": 699,
+    "aboutText": "Treats arthritis and musculoskeletal disorders.",
+    "qualifications": [
+      "BAMS",
+      "MD Ayurveda"
+    ],
+    "languages": [
+      "Hindi",
+      "Marathi",
+      "English"
+    ],
+    "slots": [
+      "09:00 AM",
+      "10:30 AM",
+      "02:00 PM",
+      "04:30 PM"
+    ]
+  },
+  {
+    "id": "DOC007",
+    "firstName": "Sneha",
+    "lastName": "Nair",
+    "profileImage": "https://i.pravatar.cc/300?img=41",
+    "specialization": "Stress & Anxiety",
+    "experienceYears": 10,
+    "rating": 4.8,
+    "reviewsCount": 175,
+    "consultationFee": 599,
+    "aboutText": "Ayurvedic mental wellness consultant.",
+    "qualifications": [
+      "BAMS"
+    ],
+    "languages": [
+      "English",
+      "Malayalam"
+    ],
+    "slots": [
+      "09:00 AM",
+      "10:30 AM",
+      "02:00 PM",
+      "04:30 PM"
+    ]
+  },
+  {
+    "id": "DOC008",
+    "firstName": "Vikas",
+    "lastName": "Mishra",
+    "profileImage": "https://i.pravatar.cc/300?img=19",
+    "specialization": "Weight Management",
+    "experienceYears": 12,
+    "rating": 4.7,
+    "reviewsCount": 180,
+    "consultationFee": 549,
+    "aboutText": "Weight loss and metabolic care specialist.",
+    "qualifications": [
+      "BAMS"
+    ],
+    "languages": [
+      "Hindi",
+      "English"
+    ],
+    "slots": [
+      "09:00 AM",
+      "10:30 AM",
+      "02:00 PM",
+      "04:30 PM"
+    ]
+  },
+  {
+    "id": "DOC009",
+    "firstName": "Aditi",
+    "lastName": "Iyer",
+    "profileImage": "https://i.pravatar.cc/300?img=49",
+    "specialization": "Panchakarma",
+    "experienceYears": 16,
+    "rating": 4.9,
+    "reviewsCount": 412,
+    "consultationFee": 899,
+    "aboutText": "Senior Panchakarma physician.",
+    "qualifications": [
+      "BAMS",
+      "MD Ayurveda"
+    ],
+    "languages": [
+      "Tamil",
+      "English"
+    ],
+    "slots": [
+      "09:00 AM",
+      "10:30 AM",
+      "02:00 PM",
+      "04:30 PM"
+    ]
+  },
+  {
+    "id": "DOC010",
+    "firstName": "Karan",
+    "lastName": "Malhotra",
+    "profileImage": "https://i.pravatar.cc/300?img=13",
+    "specialization": "Immunity",
+    "experienceYears": 7,
+    "rating": 4.5,
+    "reviewsCount": 91,
+    "consultationFee": 499,
+    "aboutText": "Focuses on immunity and preventive healthcare.",
+    "qualifications": [
+      "BAMS"
+    ],
+    "languages": [
+      "Hindi",
+      "English"
+    ],
+    "slots": [
+      "09:00 AM",
+      "10:30 AM",
+      "02:00 PM",
+      "04:30 PM"
+    ]
+  },
+  {
+    "id": "DOC011",
+    "firstName": "Pooja",
+    "lastName": "Reddy",
+    "profileImage": "https://i.pravatar.cc/300?img=50",
+    "specialization": "PCOS",
+    "experienceYears": 11,
+    "rating": 4.8,
+    "reviewsCount": 244,
+    "consultationFee": 699,
+    "aboutText": "PCOS and women's hormonal care.",
+    "qualifications": [
+      "BAMS"
+    ],
+    "languages": [
+      "Telugu",
+      "English"
+    ],
+    "slots": [
+      "09:00 AM",
+      "10:30 AM",
+      "02:00 PM",
+      "04:30 PM"
+    ]
+  },
+  {
+    "id": "DOC012",
+    "firstName": "Sanjay",
+    "lastName": "Gupta",
+    "profileImage": "https://i.pravatar.cc/300?img=21",
+    "specialization": "Respiratory Care",
+    "experienceYears": 18,
+    "rating": 4.9,
+    "reviewsCount": 451,
+    "consultationFee": 799,
+    "aboutText": "Respiratory and allergy expert.",
+    "qualifications": [
+      "BAMS",
+      "MD Ayurveda"
+    ],
+    "languages": [
+      "Hindi",
+      "English"
+    ],
+    "slots": [
+      "09:00 AM",
+      "10:30 AM",
+      "02:00 PM",
+      "04:30 PM"
+    ]
+  },
+  {
+    "id": "DOC013",
+    "firstName": "Ritika",
+    "lastName": "Kapoor",
+    "profileImage": "https://i.pravatar.cc/300?img=53",
+    "specialization": "Child Care",
+    "experienceYears": 9,
+    "rating": 4.7,
+    "reviewsCount": 143,
+    "consultationFee": 599,
+    "aboutText": "Ayurvedic pediatric consultant.",
+    "qualifications": [
+      "BAMS"
+    ],
+    "languages": [
+      "Hindi",
+      "English"
+    ],
+    "slots": [
+      "09:00 AM",
+      "10:30 AM",
+      "02:00 PM",
+      "04:30 PM"
+    ]
+  },
+  {
+    "id": "DOC014",
+    "firstName": "Harsh",
+    "lastName": "Yadav",
+    "profileImage": "https://i.pravatar.cc/300?img=23",
+    "specialization": "Liver Care",
+    "experienceYears": 14,
+    "rating": 4.8,
+    "reviewsCount": 221,
+    "consultationFee": 749,
+    "aboutText": "Liver detoxification and digestive care.",
+    "qualifications": [
+      "BAMS"
+    ],
+    "languages": [
+      "Hindi",
+      "English"
+    ],
+    "slots": [
+      "09:00 AM",
+      "10:30 AM",
+      "02:00 PM",
+      "04:30 PM"
+    ]
+  },
+  {
+    "id": "DOC015",
+    "firstName": "Kavya",
+    "lastName": "Menon",
+    "profileImage": "https://i.pravatar.cc/300?img=55",
+    "specialization": "Lifestyle Disorders",
+    "experienceYears": 12,
+    "rating": 4.9,
+    "reviewsCount": 318,
+    "consultationFee": 699,
+    "aboutText": "Lifestyle disease management specialist.",
+    "qualifications": [
+      "BAMS",
+      "MD Ayurveda"
+    ],
+    "languages": [
+      "English",
+      "Malayalam"
+    ],
+    "slots": [
+      "09:00 AM",
+      "10:30 AM",
+      "02:00 PM",
+      "04:30 PM"
+    ]
+  }
+]

@@ -1,0 +1,23 @@
+[
+  {
+    "id": "slot-1",
+    "doctorId": "doc-1",
+    "startTime": "2026-07-04T09:00:00Z",
+    "endTime": "2026-07-04T09:30:00Z",
+    "isAvailable": true
+  },
+  {
+    "id": "slot-2",
+    "doctorId": "doc-1",
+    "startTime": "2026-07-04T09:30:00Z",
+    "endTime": "2026-07-04T10:00:00Z",
+    "isAvailable": false
+  },
+  {
+    "id": "slot-3",
+    "doctorId": "doc-2",
+    "startTime": "2026-07-04T10:00:00Z",
+    "endTime": "2026-07-04T10:30:00Z",
+    "isAvailable": true
+  }
+]

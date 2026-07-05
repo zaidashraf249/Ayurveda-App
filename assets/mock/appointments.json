@@ -1,0 +1,27 @@
+[
+  {
+    "appointmentId": "APT1001",
+    "patientId": "USER001",
+    "doctorId": "DOC001",
+    "doctorName": "Dr. Meera Sharma",
+    "doctorImage": "https://i.pravatar.cc/300?img=45",
+    "slotDate": "2026-07-06",
+    "slotTime": "10:00 AM",
+    "status": "CONFIRMED",
+    "consultationFee": 699,
+    "paymentStatus": "PAID",
+    "meetLink": "https://meet.example.com/room1"
+  },
+  {
+    "appointmentId": "APT1002",
+    "patientId": "USER001",
+    "doctorId": "DOC004",
+    "doctorName": "Dr. Ankit Joshi",
+    "doctorImage": "https://i.pravatar.cc/300?img=15",
+    "slotDate": "2026-07-10",
+    "slotTime": "02:30 PM",
+    "status": "PENDING",
+    "consultationFee": 799,
+    "paymentStatus": "UNPAID"
+  }
+]

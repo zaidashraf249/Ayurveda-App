@@ -1,0 +1,51 @@
+{
+  "data": [
+    {
+      "id": "rec-1",
+      "patientId": "user-1",
+      "doctorId": "doc-1",
+      "doctorName": "Dr. Sarah Smith",
+      "title": "Initial Consultation Note",
+      "description": "Patient reported mild headache and fatigue. Advised rest and hydration.",
+      "type": "CLINICAL_NOTE",
+      "date": "2024-03-15T10:30:00Z",
+      "attachments": []
+    },
+    {
+      "id": "rec-2",
+      "patientId": "user-1",
+      "title": "Complete Blood Count",
+      "description": "Routine blood test results.",
+      "type": "LAB_REPORT",
+      "date": "2024-03-20T09:00:00Z",
+      "attachments": [
+        {
+          "id": "att-1",
+          "name": "cbc_report_mar2024.pdf",
+          "url": "https://example.com/reports/cbc.pdf",
+          "type": "PDF",
+          "size": 1024000
+        }
+      ]
+    },
+    {
+      "id": "rec-3",
+      "patientId": "user-1",
+      "doctorId": "doc-2",
+      "doctorName": "Dr. Emily Chen",
+      "title": "Paracetamol Prescription",
+      "description": "Prescription for fever.",
+      "type": "PRESCRIPTION",
+      "date": "2024-04-10T14:15:00Z",
+      "attachments": [
+        {
+          "id": "att-2",
+          "name": "prescription.jpg",
+          "url": "https://example.com/prescriptions/para.jpg",
+          "type": "IMAGE",
+          "size": 512000
+        }
+      ]
+    }
+  ]
+}

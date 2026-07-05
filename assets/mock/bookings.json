@@ -1,0 +1,13 @@
+[
+  {
+    "id": "book-1",
+    "userId": "user-1",
+    "doctorId": "doc-1",
+    "slotId": "slot-2",
+    "status": "CONFIRMED",
+    "createdAt": "2026-07-01T12:00:00Z",
+    "amountPaid": 500,
+    "symptoms": "Skin rash and itching",
+    "meetingLink": "https://meet.google.com/abc-defg-hij"
+  }
+]

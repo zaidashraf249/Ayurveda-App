@@ -5,8 +5,8 @@ import { lightTheme, darkTheme, Theme } from './index';
 const ThemeContext = createContext<Theme>(lightTheme);
 
 export const ThemeProvider = ({ children }: { children: ReactNode }) => {
-  const colorScheme = useColorScheme();
-  const theme = colorScheme === 'dark' ? darkTheme : lightTheme;
+  // User requested light theme by default
+  const theme = lightTheme;
 
   return (
     <ThemeContext.Provider value={theme}>

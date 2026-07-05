@@ -1,25 +1,13 @@
 import React from 'react';
 import { createNativeStackNavigator } from '@react-navigation/native-stack';
-import { View, Text, StyleSheet } from 'react-native';
+import { SignInScreen } from '../modules/auth/presentation/screens/SignInScreen';
+import { SignUpScreen } from '../modules/auth/presentation/screens/SignUpScreen';
 
 const Stack = createNativeStackNavigator();
 
-const DummyLoginScreen = () => (
-  <View style={styles.container}>
-    <Text>Login Screen</Text>
-  </View>
-);
-
-const styles = StyleSheet.create({
-  container: {
-    flex: 1,
-    justifyContent: 'center',
-    alignItems: 'center',
-  },
-});
-
 export const AuthNavigator = () => (
-  <Stack.Navigator>
-    <Stack.Screen name="Login" component={DummyLoginScreen} />
+  <Stack.Navigator screenOptions={{ headerShown: false }}>
+    <Stack.Screen name="SignIn" component={SignInScreen} />
+    <Stack.Screen name="SignUp" component={SignUpScreen} />
   </Stack.Navigator>
 );

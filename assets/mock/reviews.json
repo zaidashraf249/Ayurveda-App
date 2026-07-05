@@ -1,0 +1,20 @@
+[
+  {
+    "doctorId": "DOC001",
+    "userName": "Rahul",
+    "rating": 5,
+    "comment": "Very knowledgeable and polite."
+  },
+  {
+    "doctorId": "DOC001",
+    "userName": "Ayesha",
+    "rating": 4,
+    "comment": "Skin issue improved within a month."
+  },
+  {
+    "doctorId": "DOC002",
+    "userName": "Amit",
+    "rating": 5,
+    "comment": "Excellent digestive treatment."
+  }
+]

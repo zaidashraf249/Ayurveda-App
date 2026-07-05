@@ -1,0 +1,5777 @@
+[
+  {
+    "doctorId": "DOC001",
+    "date": "2026-07-04",
+    "slots": [
+      {
+        "slotId": "S1",
+        "startTime": "09:00 AM",
+        "endTime": "09:30 AM",
+        "isAvailable": true,
+        "isExpired": true
+      },
+      {
+        "slotId": "S2",
+        "startTime": "09:30 AM",
+        "endTime": "10:00 AM",
+        "isAvailable": false,
+        "isExpired": true
+      },
+      {
+        "slotId": "S3",
+        "startTime": "10:00 AM",
+        "endTime": "10:30 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S4",
+        "startTime": "10:30 AM",
+        "endTime": "11:00 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S5",
+        "startTime": "11:00 AM",
+        "endTime": "11:30 AM",
+        "isAvailable": false,
+        "isExpired": false
+      },
+      {
+        "slotId": "S6",
+        "startTime": "02:00 PM",
+        "endTime": "02:30 PM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S7",
+        "startTime": "02:30 PM",
+        "endTime": "03:00 PM",
+        "isAvailable": true,
+        "isExpired": false
+      }
+    ]
+  },
+  {
+    "doctorId": "DOC001",
+    "date": "2026-07-05",
+    "slots": [
+      {
+        "slotId": "S1",
+        "startTime": "09:00 AM",
+        "endTime": "09:30 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S2",
+        "startTime": "09:30 AM",
+        "endTime": "10:00 AM",
+        "isAvailable": false,
+        "isExpired": false
+      },
+      {
+        "slotId": "S3",
+        "startTime": "10:00 AM",
+        "endTime": "10:30 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S4",
+        "startTime": "10:30 AM",
+        "endTime": "11:00 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S5",
+        "startTime": "11:00 AM",
+        "endTime": "11:30 AM",
+        "isAvailable": false,
+        "isExpired": false
+      },
+      {
+        "slotId": "S6",
+        "startTime": "02:00 PM",
+        "endTime": "02:30 PM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S7",
+        "startTime": "02:30 PM",
+        "endTime": "03:00 PM",
+        "isAvailable": true,
+        "isExpired": false
+      }
+    ]
+  },
+  {
+    "doctorId": "DOC001",
+    "date": "2026-07-06",
+    "slots": [
+      {
+        "slotId": "S1",
+        "startTime": "09:00 AM",
+        "endTime": "09:30 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S2",
+        "startTime": "09:30 AM",
+        "endTime": "10:00 AM",
+        "isAvailable": false,
+        "isExpired": false
+      },
+      {
+        "slotId": "S3",
+        "startTime": "10:00 AM",
+        "endTime": "10:30 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S4",
+        "startTime": "10:30 AM",
+        "endTime": "11:00 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S5",
+        "startTime": "11:00 AM",
+        "endTime": "11:30 AM",
+        "isAvailable": false,
+        "isExpired": false
+      },
+      {
+        "slotId": "S6",
+        "startTime": "02:00 PM",
+        "endTime": "02:30 PM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S7",
+        "startTime": "02:30 PM",
+        "endTime": "03:00 PM",
+        "isAvailable": true,
+        "isExpired": false
+      }
+    ]
+  },
+  {
+    "doctorId": "DOC001",
+    "date": "2026-07-07",
+    "slots": [
+      {
+        "slotId": "S1",
+        "startTime": "09:00 AM",
+        "endTime": "09:30 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S2",
+        "startTime": "09:30 AM",
+        "endTime": "10:00 AM",
+        "isAvailable": false,
+        "isExpired": false
+      },
+      {
+        "slotId": "S3",
+        "startTime": "10:00 AM",
+        "endTime": "10:30 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S4",
+        "startTime": "10:30 AM",
+        "endTime": "11:00 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S5",
+        "startTime": "11:00 AM",
+        "endTime": "11:30 AM",
+        "isAvailable": false,
+        "isExpired": false
+      },
+      {
+        "slotId": "S6",
+        "startTime": "02:00 PM",
+        "endTime": "02:30 PM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S7",
+        "startTime": "02:30 PM",
+        "endTime": "03:00 PM",
+        "isAvailable": true,
+        "isExpired": false
+      }
+    ]
+  },
+  {
+    "doctorId": "DOC001",
+    "date": "2026-07-08",
+    "slots": [
+      {
+        "slotId": "S1",
+        "startTime": "09:00 AM",
+        "endTime": "09:30 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S2",
+        "startTime": "09:30 AM",
+        "endTime": "10:00 AM",
+        "isAvailable": false,
+        "isExpired": false
+      },
+      {
+        "slotId": "S3",
+        "startTime": "10:00 AM",
+        "endTime": "10:30 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S4",
+        "startTime": "10:30 AM",
+        "endTime": "11:00 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S5",
+        "startTime": "11:00 AM",
+        "endTime": "11:30 AM",
+        "isAvailable": false,
+        "isExpired": false
+      },
+      {
+        "slotId": "S6",
+        "startTime": "02:00 PM",
+        "endTime": "02:30 PM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S7",
+        "startTime": "02:30 PM",
+        "endTime": "03:00 PM",
+        "isAvailable": true,
+        "isExpired": false
+      }
+    ]
+  },
+  {
+    "doctorId": "DOC001",
+    "date": "2026-07-09",
+    "slots": [
+      {
+        "slotId": "S1",
+        "startTime": "09:00 AM",
+        "endTime": "09:30 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S2",
+        "startTime": "09:30 AM",
+        "endTime": "10:00 AM",
+        "isAvailable": false,
+        "isExpired": false
+      },
+      {
+        "slotId": "S3",
+        "startTime": "10:00 AM",
+        "endTime": "10:30 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S4",
+        "startTime": "10:30 AM",
+        "endTime": "11:00 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S5",
+        "startTime": "11:00 AM",
+        "endTime": "11:30 AM",
+        "isAvailable": false,
+        "isExpired": false
+      },
+      {
+        "slotId": "S6",
+        "startTime": "02:00 PM",
+        "endTime": "02:30 PM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S7",
+        "startTime": "02:30 PM",
+        "endTime": "03:00 PM",
+        "isAvailable": true,
+        "isExpired": false
+      }
+    ]
+  },
+  {
+    "doctorId": "DOC001",
+    "date": "2026-07-10",
+    "slots": [
+      {
+        "slotId": "S1",
+        "startTime": "09:00 AM",
+        "endTime": "09:30 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S2",
+        "startTime": "09:30 AM",
+        "endTime": "10:00 AM",
+        "isAvailable": false,
+        "isExpired": false
+      },
+      {
+        "slotId": "S3",
+        "startTime": "10:00 AM",
+        "endTime": "10:30 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S4",
+        "startTime": "10:30 AM",
+        "endTime": "11:00 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S5",
+        "startTime": "11:00 AM",
+        "endTime": "11:30 AM",
+        "isAvailable": false,
+        "isExpired": false
+      },
+      {
+        "slotId": "S6",
+        "startTime": "02:00 PM",
+        "endTime": "02:30 PM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S7",
+        "startTime": "02:30 PM",
+        "endTime": "03:00 PM",
+        "isAvailable": true,
+        "isExpired": false
+      }
+    ]
+  },
+  {
+    "doctorId": "DOC002",
+    "date": "2026-07-04",
+    "slots": [
+      {
+        "slotId": "S1",
+        "startTime": "09:00 AM",
+        "endTime": "09:30 AM",
+        "isAvailable": true,
+        "isExpired": true
+      },
+      {
+        "slotId": "S2",
+        "startTime": "09:30 AM",
+        "endTime": "10:00 AM",
+        "isAvailable": false,
+        "isExpired": true
+      },
+      {
+        "slotId": "S3",
+        "startTime": "10:00 AM",
+        "endTime": "10:30 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S4",
+        "startTime": "10:30 AM",
+        "endTime": "11:00 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S5",
+        "startTime": "11:00 AM",
+        "endTime": "11:30 AM",
+        "isAvailable": false,
+        "isExpired": false
+      },
+      {
+        "slotId": "S6",
+        "startTime": "02:00 PM",
+        "endTime": "02:30 PM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S7",
+        "startTime": "02:30 PM",
+        "endTime": "03:00 PM",
+        "isAvailable": true,
+        "isExpired": false
+      }
+    ]
+  },
+  {
+    "doctorId": "DOC002",
+    "date": "2026-07-05",
+    "slots": [
+      {
+        "slotId": "S1",
+        "startTime": "09:00 AM",
+        "endTime": "09:30 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S2",
+        "startTime": "09:30 AM",
+        "endTime": "10:00 AM",
+        "isAvailable": false,
+        "isExpired": false
+      },
+      {
+        "slotId": "S3",
+        "startTime": "10:00 AM",
+        "endTime": "10:30 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S4",
+        "startTime": "10:30 AM",
+        "endTime": "11:00 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S5",
+        "startTime": "11:00 AM",
+        "endTime": "11:30 AM",
+        "isAvailable": false,
+        "isExpired": false
+      },
+      {
+        "slotId": "S6",
+        "startTime": "02:00 PM",
+        "endTime": "02:30 PM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S7",
+        "startTime": "02:30 PM",
+        "endTime": "03:00 PM",
+        "isAvailable": true,
+        "isExpired": false
+      }
+    ]
+  },
+  {
+    "doctorId": "DOC002",
+    "date": "2026-07-06",
+    "slots": [
+      {
+        "slotId": "S1",
+        "startTime": "09:00 AM",
+        "endTime": "09:30 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S2",
+        "startTime": "09:30 AM",
+        "endTime": "10:00 AM",
+        "isAvailable": false,
+        "isExpired": false
+      },
+      {
+        "slotId": "S3",
+        "startTime": "10:00 AM",
+        "endTime": "10:30 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S4",
+        "startTime": "10:30 AM",
+        "endTime": "11:00 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S5",
+        "startTime": "11:00 AM",
+        "endTime": "11:30 AM",
+        "isAvailable": false,
+        "isExpired": false
+      },
+      {
+        "slotId": "S6",
+        "startTime": "02:00 PM",
+        "endTime": "02:30 PM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S7",
+        "startTime": "02:30 PM",
+        "endTime": "03:00 PM",
+        "isAvailable": true,
+        "isExpired": false
+      }
+    ]
+  },
+  {
+    "doctorId": "DOC002",
+    "date": "2026-07-07",
+    "slots": [
+      {
+        "slotId": "S1",
+        "startTime": "09:00 AM",
+        "endTime": "09:30 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S2",
+        "startTime": "09:30 AM",
+        "endTime": "10:00 AM",
+        "isAvailable": false,
+        "isExpired": false
+      },
+      {
+        "slotId": "S3",
+        "startTime": "10:00 AM",
+        "endTime": "10:30 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S4",
+        "startTime": "10:30 AM",
+        "endTime": "11:00 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S5",
+        "startTime": "11:00 AM",
+        "endTime": "11:30 AM",
+        "isAvailable": false,
+        "isExpired": false
+      },
+      {
+        "slotId": "S6",
+        "startTime": "02:00 PM",
+        "endTime": "02:30 PM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S7",
+        "startTime": "02:30 PM",
+        "endTime": "03:00 PM",
+        "isAvailable": true,
+        "isExpired": false
+      }
+    ]
+  },
+  {
+    "doctorId": "DOC002",
+    "date": "2026-07-08",
+    "slots": [
+      {
+        "slotId": "S1",
+        "startTime": "09:00 AM",
+        "endTime": "09:30 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S2",
+        "startTime": "09:30 AM",
+        "endTime": "10:00 AM",
+        "isAvailable": false,
+        "isExpired": false
+      },
+      {
+        "slotId": "S3",
+        "startTime": "10:00 AM",
+        "endTime": "10:30 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S4",
+        "startTime": "10:30 AM",
+        "endTime": "11:00 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S5",
+        "startTime": "11:00 AM",
+        "endTime": "11:30 AM",
+        "isAvailable": false,
+        "isExpired": false
+      },
+      {
+        "slotId": "S6",
+        "startTime": "02:00 PM",
+        "endTime": "02:30 PM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S7",
+        "startTime": "02:30 PM",
+        "endTime": "03:00 PM",
+        "isAvailable": true,
+        "isExpired": false
+      }
+    ]
+  },
+  {
+    "doctorId": "DOC002",
+    "date": "2026-07-09",
+    "slots": [
+      {
+        "slotId": "S1",
+        "startTime": "09:00 AM",
+        "endTime": "09:30 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S2",
+        "startTime": "09:30 AM",
+        "endTime": "10:00 AM",
+        "isAvailable": false,
+        "isExpired": false
+      },
+      {
+        "slotId": "S3",
+        "startTime": "10:00 AM",
+        "endTime": "10:30 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S4",
+        "startTime": "10:30 AM",
+        "endTime": "11:00 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S5",
+        "startTime": "11:00 AM",
+        "endTime": "11:30 AM",
+        "isAvailable": false,
+        "isExpired": false
+      },
+      {
+        "slotId": "S6",
+        "startTime": "02:00 PM",
+        "endTime": "02:30 PM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S7",
+        "startTime": "02:30 PM",
+        "endTime": "03:00 PM",
+        "isAvailable": true,
+        "isExpired": false
+      }
+    ]
+  },
+  {
+    "doctorId": "DOC002",
+    "date": "2026-07-10",
+    "slots": [
+      {
+        "slotId": "S1",
+        "startTime": "09:00 AM",
+        "endTime": "09:30 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S2",
+        "startTime": "09:30 AM",
+        "endTime": "10:00 AM",
+        "isAvailable": false,
+        "isExpired": false
+      },
+      {
+        "slotId": "S3",
+        "startTime": "10:00 AM",
+        "endTime": "10:30 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S4",
+        "startTime": "10:30 AM",
+        "endTime": "11:00 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S5",
+        "startTime": "11:00 AM",
+        "endTime": "11:30 AM",
+        "isAvailable": false,
+        "isExpired": false
+      },
+      {
+        "slotId": "S6",
+        "startTime": "02:00 PM",
+        "endTime": "02:30 PM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S7",
+        "startTime": "02:30 PM",
+        "endTime": "03:00 PM",
+        "isAvailable": true,
+        "isExpired": false
+      }
+    ]
+  },
+  {
+    "doctorId": "DOC003",
+    "date": "2026-07-04",
+    "slots": [
+      {
+        "slotId": "S1",
+        "startTime": "09:00 AM",
+        "endTime": "09:30 AM",
+        "isAvailable": true,
+        "isExpired": true
+      },
+      {
+        "slotId": "S2",
+        "startTime": "09:30 AM",
+        "endTime": "10:00 AM",
+        "isAvailable": false,
+        "isExpired": true
+      },
+      {
+        "slotId": "S3",
+        "startTime": "10:00 AM",
+        "endTime": "10:30 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S4",
+        "startTime": "10:30 AM",
+        "endTime": "11:00 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S5",
+        "startTime": "11:00 AM",
+        "endTime": "11:30 AM",
+        "isAvailable": false,
+        "isExpired": false
+      },
+      {
+        "slotId": "S6",
+        "startTime": "02:00 PM",
+        "endTime": "02:30 PM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S7",
+        "startTime": "02:30 PM",
+        "endTime": "03:00 PM",
+        "isAvailable": true,
+        "isExpired": false
+      }
+    ]
+  },
+  {
+    "doctorId": "DOC003",
+    "date": "2026-07-05",
+    "slots": [
+      {
+        "slotId": "S1",
+        "startTime": "09:00 AM",
+        "endTime": "09:30 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S2",
+        "startTime": "09:30 AM",
+        "endTime": "10:00 AM",
+        "isAvailable": false,
+        "isExpired": false
+      },
+      {
+        "slotId": "S3",
+        "startTime": "10:00 AM",
+        "endTime": "10:30 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S4",
+        "startTime": "10:30 AM",
+        "endTime": "11:00 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S5",
+        "startTime": "11:00 AM",
+        "endTime": "11:30 AM",
+        "isAvailable": false,
+        "isExpired": false
+      },
+      {
+        "slotId": "S6",
+        "startTime": "02:00 PM",
+        "endTime": "02:30 PM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S7",
+        "startTime": "02:30 PM",
+        "endTime": "03:00 PM",
+        "isAvailable": true,
+        "isExpired": false
+      }
+    ]
+  },
+  {
+    "doctorId": "DOC003",
+    "date": "2026-07-06",
+    "slots": [
+      {
+        "slotId": "S1",
+        "startTime": "09:00 AM",
+        "endTime": "09:30 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S2",
+        "startTime": "09:30 AM",
+        "endTime": "10:00 AM",
+        "isAvailable": false,
+        "isExpired": false
+      },
+      {
+        "slotId": "S3",
+        "startTime": "10:00 AM",
+        "endTime": "10:30 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S4",
+        "startTime": "10:30 AM",
+        "endTime": "11:00 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S5",
+        "startTime": "11:00 AM",
+        "endTime": "11:30 AM",
+        "isAvailable": false,
+        "isExpired": false
+      },
+      {
+        "slotId": "S6",
+        "startTime": "02:00 PM",
+        "endTime": "02:30 PM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S7",
+        "startTime": "02:30 PM",
+        "endTime": "03:00 PM",
+        "isAvailable": true,
+        "isExpired": false
+      }
+    ]
+  },
+  {
+    "doctorId": "DOC003",
+    "date": "2026-07-07",
+    "slots": [
+      {
+        "slotId": "S1",
+        "startTime": "09:00 AM",
+        "endTime": "09:30 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S2",
+        "startTime": "09:30 AM",
+        "endTime": "10:00 AM",
+        "isAvailable": false,
+        "isExpired": false
+      },
+      {
+        "slotId": "S3",
+        "startTime": "10:00 AM",
+        "endTime": "10:30 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S4",
+        "startTime": "10:30 AM",
+        "endTime": "11:00 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S5",
+        "startTime": "11:00 AM",
+        "endTime": "11:30 AM",
+        "isAvailable": false,
+        "isExpired": false
+      },
+      {
+        "slotId": "S6",
+        "startTime": "02:00 PM",
+        "endTime": "02:30 PM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S7",
+        "startTime": "02:30 PM",
+        "endTime": "03:00 PM",
+        "isAvailable": true,
+        "isExpired": false
+      }
+    ]
+  },
+  {
+    "doctorId": "DOC003",
+    "date": "2026-07-08",
+    "slots": [
+      {
+        "slotId": "S1",
+        "startTime": "09:00 AM",
+        "endTime": "09:30 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S2",
+        "startTime": "09:30 AM",
+        "endTime": "10:00 AM",
+        "isAvailable": false,
+        "isExpired": false
+      },
+      {
+        "slotId": "S3",
+        "startTime": "10:00 AM",
+        "endTime": "10:30 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S4",
+        "startTime": "10:30 AM",
+        "endTime": "11:00 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S5",
+        "startTime": "11:00 AM",
+        "endTime": "11:30 AM",
+        "isAvailable": false,
+        "isExpired": false
+      },
+      {
+        "slotId": "S6",
+        "startTime": "02:00 PM",
+        "endTime": "02:30 PM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S7",
+        "startTime": "02:30 PM",
+        "endTime": "03:00 PM",
+        "isAvailable": true,
+        "isExpired": false
+      }
+    ]
+  },
+  {
+    "doctorId": "DOC003",
+    "date": "2026-07-09",
+    "slots": [
+      {
+        "slotId": "S1",
+        "startTime": "09:00 AM",
+        "endTime": "09:30 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S2",
+        "startTime": "09:30 AM",
+        "endTime": "10:00 AM",
+        "isAvailable": false,
+        "isExpired": false
+      },
+      {
+        "slotId": "S3",
+        "startTime": "10:00 AM",
+        "endTime": "10:30 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S4",
+        "startTime": "10:30 AM",
+        "endTime": "11:00 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S5",
+        "startTime": "11:00 AM",
+        "endTime": "11:30 AM",
+        "isAvailable": false,
+        "isExpired": false
+      },
+      {
+        "slotId": "S6",
+        "startTime": "02:00 PM",
+        "endTime": "02:30 PM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S7",
+        "startTime": "02:30 PM",
+        "endTime": "03:00 PM",
+        "isAvailable": true,
+        "isExpired": false
+      }
+    ]
+  },
+  {
+    "doctorId": "DOC003",
+    "date": "2026-07-10",
+    "slots": [
+      {
+        "slotId": "S1",
+        "startTime": "09:00 AM",
+        "endTime": "09:30 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S2",
+        "startTime": "09:30 AM",
+        "endTime": "10:00 AM",
+        "isAvailable": false,
+        "isExpired": false
+      },
+      {
+        "slotId": "S3",
+        "startTime": "10:00 AM",
+        "endTime": "10:30 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S4",
+        "startTime": "10:30 AM",
+        "endTime": "11:00 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S5",
+        "startTime": "11:00 AM",
+        "endTime": "11:30 AM",
+        "isAvailable": false,
+        "isExpired": false
+      },
+      {
+        "slotId": "S6",
+        "startTime": "02:00 PM",
+        "endTime": "02:30 PM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S7",
+        "startTime": "02:30 PM",
+        "endTime": "03:00 PM",
+        "isAvailable": true,
+        "isExpired": false
+      }
+    ]
+  },
+  {
+    "doctorId": "DOC004",
+    "date": "2026-07-04",
+    "slots": [
+      {
+        "slotId": "S1",
+        "startTime": "09:00 AM",
+        "endTime": "09:30 AM",
+        "isAvailable": true,
+        "isExpired": true
+      },
+      {
+        "slotId": "S2",
+        "startTime": "09:30 AM",
+        "endTime": "10:00 AM",
+        "isAvailable": false,
+        "isExpired": true
+      },
+      {
+        "slotId": "S3",
+        "startTime": "10:00 AM",
+        "endTime": "10:30 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S4",
+        "startTime": "10:30 AM",
+        "endTime": "11:00 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S5",
+        "startTime": "11:00 AM",
+        "endTime": "11:30 AM",
+        "isAvailable": false,
+        "isExpired": false
+      },
+      {
+        "slotId": "S6",
+        "startTime": "02:00 PM",
+        "endTime": "02:30 PM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S7",
+        "startTime": "02:30 PM",
+        "endTime": "03:00 PM",
+        "isAvailable": true,
+        "isExpired": false
+      }
+    ]
+  },
+  {
+    "doctorId": "DOC004",
+    "date": "2026-07-05",
+    "slots": [
+      {
+        "slotId": "S1",
+        "startTime": "09:00 AM",
+        "endTime": "09:30 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S2",
+        "startTime": "09:30 AM",
+        "endTime": "10:00 AM",
+        "isAvailable": false,
+        "isExpired": false
+      },
+      {
+        "slotId": "S3",
+        "startTime": "10:00 AM",
+        "endTime": "10:30 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S4",
+        "startTime": "10:30 AM",
+        "endTime": "11:00 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S5",
+        "startTime": "11:00 AM",
+        "endTime": "11:30 AM",
+        "isAvailable": false,
+        "isExpired": false
+      },
+      {
+        "slotId": "S6",
+        "startTime": "02:00 PM",
+        "endTime": "02:30 PM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S7",
+        "startTime": "02:30 PM",
+        "endTime": "03:00 PM",
+        "isAvailable": true,
+        "isExpired": false
+      }
+    ]
+  },
+  {
+    "doctorId": "DOC004",
+    "date": "2026-07-06",
+    "slots": [
+      {
+        "slotId": "S1",
+        "startTime": "09:00 AM",
+        "endTime": "09:30 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S2",
+        "startTime": "09:30 AM",
+        "endTime": "10:00 AM",
+        "isAvailable": false,
+        "isExpired": false
+      },
+      {
+        "slotId": "S3",
+        "startTime": "10:00 AM",
+        "endTime": "10:30 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S4",
+        "startTime": "10:30 AM",
+        "endTime": "11:00 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S5",
+        "startTime": "11:00 AM",
+        "endTime": "11:30 AM",
+        "isAvailable": false,
+        "isExpired": false
+      },
+      {
+        "slotId": "S6",
+        "startTime": "02:00 PM",
+        "endTime": "02:30 PM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S7",
+        "startTime": "02:30 PM",
+        "endTime": "03:00 PM",
+        "isAvailable": true,
+        "isExpired": false
+      }
+    ]
+  },
+  {
+    "doctorId": "DOC004",
+    "date": "2026-07-07",
+    "slots": [
+      {
+        "slotId": "S1",
+        "startTime": "09:00 AM",
+        "endTime": "09:30 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S2",
+        "startTime": "09:30 AM",
+        "endTime": "10:00 AM",
+        "isAvailable": false,
+        "isExpired": false
+      },
+      {
+        "slotId": "S3",
+        "startTime": "10:00 AM",
+        "endTime": "10:30 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S4",
+        "startTime": "10:30 AM",
+        "endTime": "11:00 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S5",
+        "startTime": "11:00 AM",
+        "endTime": "11:30 AM",
+        "isAvailable": false,
+        "isExpired": false
+      },
+      {
+        "slotId": "S6",
+        "startTime": "02:00 PM",
+        "endTime": "02:30 PM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S7",
+        "startTime": "02:30 PM",
+        "endTime": "03:00 PM",
+        "isAvailable": true,
+        "isExpired": false
+      }
+    ]
+  },
+  {
+    "doctorId": "DOC004",
+    "date": "2026-07-08",
+    "slots": [
+      {
+        "slotId": "S1",
+        "startTime": "09:00 AM",
+        "endTime": "09:30 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S2",
+        "startTime": "09:30 AM",
+        "endTime": "10:00 AM",
+        "isAvailable": false,
+        "isExpired": false
+      },
+      {
+        "slotId": "S3",
+        "startTime": "10:00 AM",
+        "endTime": "10:30 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S4",
+        "startTime": "10:30 AM",
+        "endTime": "11:00 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S5",
+        "startTime": "11:00 AM",
+        "endTime": "11:30 AM",
+        "isAvailable": false,
+        "isExpired": false
+      },
+      {
+        "slotId": "S6",
+        "startTime": "02:00 PM",
+        "endTime": "02:30 PM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S7",
+        "startTime": "02:30 PM",
+        "endTime": "03:00 PM",
+        "isAvailable": true,
+        "isExpired": false
+      }
+    ]
+  },
+  {
+    "doctorId": "DOC004",
+    "date": "2026-07-09",
+    "slots": [
+      {
+        "slotId": "S1",
+        "startTime": "09:00 AM",
+        "endTime": "09:30 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S2",
+        "startTime": "09:30 AM",
+        "endTime": "10:00 AM",
+        "isAvailable": false,
+        "isExpired": false
+      },
+      {
+        "slotId": "S3",
+        "startTime": "10:00 AM",
+        "endTime": "10:30 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S4",
+        "startTime": "10:30 AM",
+        "endTime": "11:00 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S5",
+        "startTime": "11:00 AM",
+        "endTime": "11:30 AM",
+        "isAvailable": false,
+        "isExpired": false
+      },
+      {
+        "slotId": "S6",
+        "startTime": "02:00 PM",
+        "endTime": "02:30 PM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S7",
+        "startTime": "02:30 PM",
+        "endTime": "03:00 PM",
+        "isAvailable": true,
+        "isExpired": false
+      }
+    ]
+  },
+  {
+    "doctorId": "DOC004",
+    "date": "2026-07-10",
+    "slots": [
+      {
+        "slotId": "S1",
+        "startTime": "09:00 AM",
+        "endTime": "09:30 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S2",
+        "startTime": "09:30 AM",
+        "endTime": "10:00 AM",
+        "isAvailable": false,
+        "isExpired": false
+      },
+      {
+        "slotId": "S3",
+        "startTime": "10:00 AM",
+        "endTime": "10:30 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S4",
+        "startTime": "10:30 AM",
+        "endTime": "11:00 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S5",
+        "startTime": "11:00 AM",
+        "endTime": "11:30 AM",
+        "isAvailable": false,
+        "isExpired": false
+      },
+      {
+        "slotId": "S6",
+        "startTime": "02:00 PM",
+        "endTime": "02:30 PM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S7",
+        "startTime": "02:30 PM",
+        "endTime": "03:00 PM",
+        "isAvailable": true,
+        "isExpired": false
+      }
+    ]
+  },
+  {
+    "doctorId": "DOC005",
+    "date": "2026-07-04",
+    "slots": [
+      {
+        "slotId": "S1",
+        "startTime": "09:00 AM",
+        "endTime": "09:30 AM",
+        "isAvailable": true,
+        "isExpired": true
+      },
+      {
+        "slotId": "S2",
+        "startTime": "09:30 AM",
+        "endTime": "10:00 AM",
+        "isAvailable": false,
+        "isExpired": true
+      },
+      {
+        "slotId": "S3",
+        "startTime": "10:00 AM",
+        "endTime": "10:30 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S4",
+        "startTime": "10:30 AM",
+        "endTime": "11:00 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S5",
+        "startTime": "11:00 AM",
+        "endTime": "11:30 AM",
+        "isAvailable": false,
+        "isExpired": false
+      },
+      {
+        "slotId": "S6",
+        "startTime": "02:00 PM",
+        "endTime": "02:30 PM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S7",
+        "startTime": "02:30 PM",
+        "endTime": "03:00 PM",
+        "isAvailable": true,
+        "isExpired": false
+      }
+    ]
+  },
+  {
+    "doctorId": "DOC005",
+    "date": "2026-07-05",
+    "slots": [
+      {
+        "slotId": "S1",
+        "startTime": "09:00 AM",
+        "endTime": "09:30 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S2",
+        "startTime": "09:30 AM",
+        "endTime": "10:00 AM",
+        "isAvailable": false,
+        "isExpired": false
+      },
+      {
+        "slotId": "S3",
+        "startTime": "10:00 AM",
+        "endTime": "10:30 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S4",
+        "startTime": "10:30 AM",
+        "endTime": "11:00 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S5",
+        "startTime": "11:00 AM",
+        "endTime": "11:30 AM",
+        "isAvailable": false,
+        "isExpired": false
+      },
+      {
+        "slotId": "S6",
+        "startTime": "02:00 PM",
+        "endTime": "02:30 PM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S7",
+        "startTime": "02:30 PM",
+        "endTime": "03:00 PM",
+        "isAvailable": true,
+        "isExpired": false
+      }
+    ]
+  },
+  {
+    "doctorId": "DOC005",
+    "date": "2026-07-06",
+    "slots": [
+      {
+        "slotId": "S1",
+        "startTime": "09:00 AM",
+        "endTime": "09:30 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S2",
+        "startTime": "09:30 AM",
+        "endTime": "10:00 AM",
+        "isAvailable": false,
+        "isExpired": false
+      },
+      {
+        "slotId": "S3",
+        "startTime": "10:00 AM",
+        "endTime": "10:30 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S4",
+        "startTime": "10:30 AM",
+        "endTime": "11:00 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S5",
+        "startTime": "11:00 AM",
+        "endTime": "11:30 AM",
+        "isAvailable": false,
+        "isExpired": false
+      },
+      {
+        "slotId": "S6",
+        "startTime": "02:00 PM",
+        "endTime": "02:30 PM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S7",
+        "startTime": "02:30 PM",
+        "endTime": "03:00 PM",
+        "isAvailable": true,
+        "isExpired": false
+      }
+    ]
+  },
+  {
+    "doctorId": "DOC005",
+    "date": "2026-07-07",
+    "slots": [
+      {
+        "slotId": "S1",
+        "startTime": "09:00 AM",
+        "endTime": "09:30 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S2",
+        "startTime": "09:30 AM",
+        "endTime": "10:00 AM",
+        "isAvailable": false,
+        "isExpired": false
+      },
+      {
+        "slotId": "S3",
+        "startTime": "10:00 AM",
+        "endTime": "10:30 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S4",
+        "startTime": "10:30 AM",
+        "endTime": "11:00 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S5",
+        "startTime": "11:00 AM",
+        "endTime": "11:30 AM",
+        "isAvailable": false,
+        "isExpired": false
+      },
+      {
+        "slotId": "S6",
+        "startTime": "02:00 PM",
+        "endTime": "02:30 PM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S7",
+        "startTime": "02:30 PM",
+        "endTime": "03:00 PM",
+        "isAvailable": true,
+        "isExpired": false
+      }
+    ]
+  },
+  {
+    "doctorId": "DOC005",
+    "date": "2026-07-08",
+    "slots": [
+      {
+        "slotId": "S1",
+        "startTime": "09:00 AM",
+        "endTime": "09:30 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S2",
+        "startTime": "09:30 AM",
+        "endTime": "10:00 AM",
+        "isAvailable": false,
+        "isExpired": false
+      },
+      {
+        "slotId": "S3",
+        "startTime": "10:00 AM",
+        "endTime": "10:30 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S4",
+        "startTime": "10:30 AM",
+        "endTime": "11:00 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S5",
+        "startTime": "11:00 AM",
+        "endTime": "11:30 AM",
+        "isAvailable": false,
+        "isExpired": false
+      },
+      {
+        "slotId": "S6",
+        "startTime": "02:00 PM",
+        "endTime": "02:30 PM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S7",
+        "startTime": "02:30 PM",
+        "endTime": "03:00 PM",
+        "isAvailable": true,
+        "isExpired": false
+      }
+    ]
+  },
+  {
+    "doctorId": "DOC005",
+    "date": "2026-07-09",
+    "slots": [
+      {
+        "slotId": "S1",
+        "startTime": "09:00 AM",
+        "endTime": "09:30 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S2",
+        "startTime": "09:30 AM",
+        "endTime": "10:00 AM",
+        "isAvailable": false,
+        "isExpired": false
+      },
+      {
+        "slotId": "S3",
+        "startTime": "10:00 AM",
+        "endTime": "10:30 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S4",
+        "startTime": "10:30 AM",
+        "endTime": "11:00 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S5",
+        "startTime": "11:00 AM",
+        "endTime": "11:30 AM",
+        "isAvailable": false,
+        "isExpired": false
+      },
+      {
+        "slotId": "S6",
+        "startTime": "02:00 PM",
+        "endTime": "02:30 PM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S7",
+        "startTime": "02:30 PM",
+        "endTime": "03:00 PM",
+        "isAvailable": true,
+        "isExpired": false
+      }
+    ]
+  },
+  {
+    "doctorId": "DOC005",
+    "date": "2026-07-10",
+    "slots": [
+      {
+        "slotId": "S1",
+        "startTime": "09:00 AM",
+        "endTime": "09:30 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S2",
+        "startTime": "09:30 AM",
+        "endTime": "10:00 AM",
+        "isAvailable": false,
+        "isExpired": false
+      },
+      {
+        "slotId": "S3",
+        "startTime": "10:00 AM",
+        "endTime": "10:30 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S4",
+        "startTime": "10:30 AM",
+        "endTime": "11:00 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S5",
+        "startTime": "11:00 AM",
+        "endTime": "11:30 AM",
+        "isAvailable": false,
+        "isExpired": false
+      },
+      {
+        "slotId": "S6",
+        "startTime": "02:00 PM",
+        "endTime": "02:30 PM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S7",
+        "startTime": "02:30 PM",
+        "endTime": "03:00 PM",
+        "isAvailable": true,
+        "isExpired": false
+      }
+    ]
+  },
+  {
+    "doctorId": "DOC006",
+    "date": "2026-07-04",
+    "slots": [
+      {
+        "slotId": "S1",
+        "startTime": "09:00 AM",
+        "endTime": "09:30 AM",
+        "isAvailable": true,
+        "isExpired": true
+      },
+      {
+        "slotId": "S2",
+        "startTime": "09:30 AM",
+        "endTime": "10:00 AM",
+        "isAvailable": false,
+        "isExpired": true
+      },
+      {
+        "slotId": "S3",
+        "startTime": "10:00 AM",
+        "endTime": "10:30 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S4",
+        "startTime": "10:30 AM",
+        "endTime": "11:00 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S5",
+        "startTime": "11:00 AM",
+        "endTime": "11:30 AM",
+        "isAvailable": false,
+        "isExpired": false
+      },
+      {
+        "slotId": "S6",
+        "startTime": "02:00 PM",
+        "endTime": "02:30 PM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S7",
+        "startTime": "02:30 PM",
+        "endTime": "03:00 PM",
+        "isAvailable": true,
+        "isExpired": false
+      }
+    ]
+  },
+  {
+    "doctorId": "DOC006",
+    "date": "2026-07-05",
+    "slots": [
+      {
+        "slotId": "S1",
+        "startTime": "09:00 AM",
+        "endTime": "09:30 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S2",
+        "startTime": "09:30 AM",
+        "endTime": "10:00 AM",
+        "isAvailable": false,
+        "isExpired": false
+      },
+      {
+        "slotId": "S3",
+        "startTime": "10:00 AM",
+        "endTime": "10:30 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S4",
+        "startTime": "10:30 AM",
+        "endTime": "11:00 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S5",
+        "startTime": "11:00 AM",
+        "endTime": "11:30 AM",
+        "isAvailable": false,
+        "isExpired": false
+      },
+      {
+        "slotId": "S6",
+        "startTime": "02:00 PM",
+        "endTime": "02:30 PM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S7",
+        "startTime": "02:30 PM",
+        "endTime": "03:00 PM",
+        "isAvailable": true,
+        "isExpired": false
+      }
+    ]
+  },
+  {
+    "doctorId": "DOC006",
+    "date": "2026-07-06",
+    "slots": [
+      {
+        "slotId": "S1",
+        "startTime": "09:00 AM",
+        "endTime": "09:30 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S2",
+        "startTime": "09:30 AM",
+        "endTime": "10:00 AM",
+        "isAvailable": false,
+        "isExpired": false
+      },
+      {
+        "slotId": "S3",
+        "startTime": "10:00 AM",
+        "endTime": "10:30 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S4",
+        "startTime": "10:30 AM",
+        "endTime": "11:00 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S5",
+        "startTime": "11:00 AM",
+        "endTime": "11:30 AM",
+        "isAvailable": false,
+        "isExpired": false
+      },
+      {
+        "slotId": "S6",
+        "startTime": "02:00 PM",
+        "endTime": "02:30 PM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S7",
+        "startTime": "02:30 PM",
+        "endTime": "03:00 PM",
+        "isAvailable": true,
+        "isExpired": false
+      }
+    ]
+  },
+  {
+    "doctorId": "DOC006",
+    "date": "2026-07-07",
+    "slots": [
+      {
+        "slotId": "S1",
+        "startTime": "09:00 AM",
+        "endTime": "09:30 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S2",
+        "startTime": "09:30 AM",
+        "endTime": "10:00 AM",
+        "isAvailable": false,
+        "isExpired": false
+      },
+      {
+        "slotId": "S3",
+        "startTime": "10:00 AM",
+        "endTime": "10:30 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S4",
+        "startTime": "10:30 AM",
+        "endTime": "11:00 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S5",
+        "startTime": "11:00 AM",
+        "endTime": "11:30 AM",
+        "isAvailable": false,
+        "isExpired": false
+      },
+      {
+        "slotId": "S6",
+        "startTime": "02:00 PM",
+        "endTime": "02:30 PM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S7",
+        "startTime": "02:30 PM",
+        "endTime": "03:00 PM",
+        "isAvailable": true,
+        "isExpired": false
+      }
+    ]
+  },
+  {
+    "doctorId": "DOC006",
+    "date": "2026-07-08",
+    "slots": [
+      {
+        "slotId": "S1",
+        "startTime": "09:00 AM",
+        "endTime": "09:30 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S2",
+        "startTime": "09:30 AM",
+        "endTime": "10:00 AM",
+        "isAvailable": false,
+        "isExpired": false
+      },
+      {
+        "slotId": "S3",
+        "startTime": "10:00 AM",
+        "endTime": "10:30 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S4",
+        "startTime": "10:30 AM",
+        "endTime": "11:00 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S5",
+        "startTime": "11:00 AM",
+        "endTime": "11:30 AM",
+        "isAvailable": false,
+        "isExpired": false
+      },
+      {
+        "slotId": "S6",
+        "startTime": "02:00 PM",
+        "endTime": "02:30 PM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S7",
+        "startTime": "02:30 PM",
+        "endTime": "03:00 PM",
+        "isAvailable": true,
+        "isExpired": false
+      }
+    ]
+  },
+  {
+    "doctorId": "DOC006",
+    "date": "2026-07-09",
+    "slots": [
+      {
+        "slotId": "S1",
+        "startTime": "09:00 AM",
+        "endTime": "09:30 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S2",
+        "startTime": "09:30 AM",
+        "endTime": "10:00 AM",
+        "isAvailable": false,
+        "isExpired": false
+      },
+      {
+        "slotId": "S3",
+        "startTime": "10:00 AM",
+        "endTime": "10:30 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S4",
+        "startTime": "10:30 AM",
+        "endTime": "11:00 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S5",
+        "startTime": "11:00 AM",
+        "endTime": "11:30 AM",
+        "isAvailable": false,
+        "isExpired": false
+      },
+      {
+        "slotId": "S6",
+        "startTime": "02:00 PM",
+        "endTime": "02:30 PM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S7",
+        "startTime": "02:30 PM",
+        "endTime": "03:00 PM",
+        "isAvailable": true,
+        "isExpired": false
+      }
+    ]
+  },
+  {
+    "doctorId": "DOC006",
+    "date": "2026-07-10",
+    "slots": [
+      {
+        "slotId": "S1",
+        "startTime": "09:00 AM",
+        "endTime": "09:30 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S2",
+        "startTime": "09:30 AM",
+        "endTime": "10:00 AM",
+        "isAvailable": false,
+        "isExpired": false
+      },
+      {
+        "slotId": "S3",
+        "startTime": "10:00 AM",
+        "endTime": "10:30 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S4",
+        "startTime": "10:30 AM",
+        "endTime": "11:00 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S5",
+        "startTime": "11:00 AM",
+        "endTime": "11:30 AM",
+        "isAvailable": false,
+        "isExpired": false
+      },
+      {
+        "slotId": "S6",
+        "startTime": "02:00 PM",
+        "endTime": "02:30 PM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S7",
+        "startTime": "02:30 PM",
+        "endTime": "03:00 PM",
+        "isAvailable": true,
+        "isExpired": false
+      }
+    ]
+  },
+  {
+    "doctorId": "DOC007",
+    "date": "2026-07-04",
+    "slots": [
+      {
+        "slotId": "S1",
+        "startTime": "09:00 AM",
+        "endTime": "09:30 AM",
+        "isAvailable": true,
+        "isExpired": true
+      },
+      {
+        "slotId": "S2",
+        "startTime": "09:30 AM",
+        "endTime": "10:00 AM",
+        "isAvailable": false,
+        "isExpired": true
+      },
+      {
+        "slotId": "S3",
+        "startTime": "10:00 AM",
+        "endTime": "10:30 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S4",
+        "startTime": "10:30 AM",
+        "endTime": "11:00 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S5",
+        "startTime": "11:00 AM",
+        "endTime": "11:30 AM",
+        "isAvailable": false,
+        "isExpired": false
+      },
+      {
+        "slotId": "S6",
+        "startTime": "02:00 PM",
+        "endTime": "02:30 PM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S7",
+        "startTime": "02:30 PM",
+        "endTime": "03:00 PM",
+        "isAvailable": true,
+        "isExpired": false
+      }
+    ]
+  },
+  {
+    "doctorId": "DOC007",
+    "date": "2026-07-05",
+    "slots": [
+      {
+        "slotId": "S1",
+        "startTime": "09:00 AM",
+        "endTime": "09:30 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S2",
+        "startTime": "09:30 AM",
+        "endTime": "10:00 AM",
+        "isAvailable": false,
+        "isExpired": false
+      },
+      {
+        "slotId": "S3",
+        "startTime": "10:00 AM",
+        "endTime": "10:30 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S4",
+        "startTime": "10:30 AM",
+        "endTime": "11:00 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S5",
+        "startTime": "11:00 AM",
+        "endTime": "11:30 AM",
+        "isAvailable": false,
+        "isExpired": false
+      },
+      {
+        "slotId": "S6",
+        "startTime": "02:00 PM",
+        "endTime": "02:30 PM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S7",
+        "startTime": "02:30 PM",
+        "endTime": "03:00 PM",
+        "isAvailable": true,
+        "isExpired": false
+      }
+    ]
+  },
+  {
+    "doctorId": "DOC007",
+    "date": "2026-07-06",
+    "slots": [
+      {
+        "slotId": "S1",
+        "startTime": "09:00 AM",
+        "endTime": "09:30 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S2",
+        "startTime": "09:30 AM",
+        "endTime": "10:00 AM",
+        "isAvailable": false,
+        "isExpired": false
+      },
+      {
+        "slotId": "S3",
+        "startTime": "10:00 AM",
+        "endTime": "10:30 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S4",
+        "startTime": "10:30 AM",
+        "endTime": "11:00 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S5",
+        "startTime": "11:00 AM",
+        "endTime": "11:30 AM",
+        "isAvailable": false,
+        "isExpired": false
+      },
+      {
+        "slotId": "S6",
+        "startTime": "02:00 PM",
+        "endTime": "02:30 PM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S7",
+        "startTime": "02:30 PM",
+        "endTime": "03:00 PM",
+        "isAvailable": true,
+        "isExpired": false
+      }
+    ]
+  },
+  {
+    "doctorId": "DOC007",
+    "date": "2026-07-07",
+    "slots": [
+      {
+        "slotId": "S1",
+        "startTime": "09:00 AM",
+        "endTime": "09:30 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S2",
+        "startTime": "09:30 AM",
+        "endTime": "10:00 AM",
+        "isAvailable": false,
+        "isExpired": false
+      },
+      {
+        "slotId": "S3",
+        "startTime": "10:00 AM",
+        "endTime": "10:30 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S4",
+        "startTime": "10:30 AM",
+        "endTime": "11:00 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S5",
+        "startTime": "11:00 AM",
+        "endTime": "11:30 AM",
+        "isAvailable": false,
+        "isExpired": false
+      },
+      {
+        "slotId": "S6",
+        "startTime": "02:00 PM",
+        "endTime": "02:30 PM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S7",
+        "startTime": "02:30 PM",
+        "endTime": "03:00 PM",
+        "isAvailable": true,
+        "isExpired": false
+      }
+    ]
+  },
+  {
+    "doctorId": "DOC007",
+    "date": "2026-07-08",
+    "slots": [
+      {
+        "slotId": "S1",
+        "startTime": "09:00 AM",
+        "endTime": "09:30 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S2",
+        "startTime": "09:30 AM",
+        "endTime": "10:00 AM",
+        "isAvailable": false,
+        "isExpired": false
+      },
+      {
+        "slotId": "S3",
+        "startTime": "10:00 AM",
+        "endTime": "10:30 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S4",
+        "startTime": "10:30 AM",
+        "endTime": "11:00 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S5",
+        "startTime": "11:00 AM",
+        "endTime": "11:30 AM",
+        "isAvailable": false,
+        "isExpired": false
+      },
+      {
+        "slotId": "S6",
+        "startTime": "02:00 PM",
+        "endTime": "02:30 PM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S7",
+        "startTime": "02:30 PM",
+        "endTime": "03:00 PM",
+        "isAvailable": true,
+        "isExpired": false
+      }
+    ]
+  },
+  {
+    "doctorId": "DOC007",
+    "date": "2026-07-09",
+    "slots": [
+      {
+        "slotId": "S1",
+        "startTime": "09:00 AM",
+        "endTime": "09:30 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S2",
+        "startTime": "09:30 AM",
+        "endTime": "10:00 AM",
+        "isAvailable": false,
+        "isExpired": false
+      },
+      {
+        "slotId": "S3",
+        "startTime": "10:00 AM",
+        "endTime": "10:30 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S4",
+        "startTime": "10:30 AM",
+        "endTime": "11:00 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S5",
+        "startTime": "11:00 AM",
+        "endTime": "11:30 AM",
+        "isAvailable": false,
+        "isExpired": false
+      },
+      {
+        "slotId": "S6",
+        "startTime": "02:00 PM",
+        "endTime": "02:30 PM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S7",
+        "startTime": "02:30 PM",
+        "endTime": "03:00 PM",
+        "isAvailable": true,
+        "isExpired": false
+      }
+    ]
+  },
+  {
+    "doctorId": "DOC007",
+    "date": "2026-07-10",
+    "slots": [
+      {
+        "slotId": "S1",
+        "startTime": "09:00 AM",
+        "endTime": "09:30 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S2",
+        "startTime": "09:30 AM",
+        "endTime": "10:00 AM",
+        "isAvailable": false,
+        "isExpired": false
+      },
+      {
+        "slotId": "S3",
+        "startTime": "10:00 AM",
+        "endTime": "10:30 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S4",
+        "startTime": "10:30 AM",
+        "endTime": "11:00 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S5",
+        "startTime": "11:00 AM",
+        "endTime": "11:30 AM",
+        "isAvailable": false,
+        "isExpired": false
+      },
+      {
+        "slotId": "S6",
+        "startTime": "02:00 PM",
+        "endTime": "02:30 PM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S7",
+        "startTime": "02:30 PM",
+        "endTime": "03:00 PM",
+        "isAvailable": true,
+        "isExpired": false
+      }
+    ]
+  },
+  {
+    "doctorId": "DOC008",
+    "date": "2026-07-04",
+    "slots": [
+      {
+        "slotId": "S1",
+        "startTime": "09:00 AM",
+        "endTime": "09:30 AM",
+        "isAvailable": true,
+        "isExpired": true
+      },
+      {
+        "slotId": "S2",
+        "startTime": "09:30 AM",
+        "endTime": "10:00 AM",
+        "isAvailable": false,
+        "isExpired": true
+      },
+      {
+        "slotId": "S3",
+        "startTime": "10:00 AM",
+        "endTime": "10:30 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S4",
+        "startTime": "10:30 AM",
+        "endTime": "11:00 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S5",
+        "startTime": "11:00 AM",
+        "endTime": "11:30 AM",
+        "isAvailable": false,
+        "isExpired": false
+      },
+      {
+        "slotId": "S6",
+        "startTime": "02:00 PM",
+        "endTime": "02:30 PM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S7",
+        "startTime": "02:30 PM",
+        "endTime": "03:00 PM",
+        "isAvailable": true,
+        "isExpired": false
+      }
+    ]
+  },
+  {
+    "doctorId": "DOC008",
+    "date": "2026-07-05",
+    "slots": [
+      {
+        "slotId": "S1",
+        "startTime": "09:00 AM",
+        "endTime": "09:30 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S2",
+        "startTime": "09:30 AM",
+        "endTime": "10:00 AM",
+        "isAvailable": false,
+        "isExpired": false
+      },
+      {
+        "slotId": "S3",
+        "startTime": "10:00 AM",
+        "endTime": "10:30 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S4",
+        "startTime": "10:30 AM",
+        "endTime": "11:00 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S5",
+        "startTime": "11:00 AM",
+        "endTime": "11:30 AM",
+        "isAvailable": false,
+        "isExpired": false
+      },
+      {
+        "slotId": "S6",
+        "startTime": "02:00 PM",
+        "endTime": "02:30 PM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S7",
+        "startTime": "02:30 PM",
+        "endTime": "03:00 PM",
+        "isAvailable": true,
+        "isExpired": false
+      }
+    ]
+  },
+  {
+    "doctorId": "DOC008",
+    "date": "2026-07-06",
+    "slots": [
+      {
+        "slotId": "S1",
+        "startTime": "09:00 AM",
+        "endTime": "09:30 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S2",
+        "startTime": "09:30 AM",
+        "endTime": "10:00 AM",
+        "isAvailable": false,
+        "isExpired": false
+      },
+      {
+        "slotId": "S3",
+        "startTime": "10:00 AM",
+        "endTime": "10:30 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S4",
+        "startTime": "10:30 AM",
+        "endTime": "11:00 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S5",
+        "startTime": "11:00 AM",
+        "endTime": "11:30 AM",
+        "isAvailable": false,
+        "isExpired": false
+      },
+      {
+        "slotId": "S6",
+        "startTime": "02:00 PM",
+        "endTime": "02:30 PM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S7",
+        "startTime": "02:30 PM",
+        "endTime": "03:00 PM",
+        "isAvailable": true,
+        "isExpired": false
+      }
+    ]
+  },
+  {
+    "doctorId": "DOC008",
+    "date": "2026-07-07",
+    "slots": [
+      {
+        "slotId": "S1",
+        "startTime": "09:00 AM",
+        "endTime": "09:30 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S2",
+        "startTime": "09:30 AM",
+        "endTime": "10:00 AM",
+        "isAvailable": false,
+        "isExpired": false
+      },
+      {
+        "slotId": "S3",
+        "startTime": "10:00 AM",
+        "endTime": "10:30 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S4",
+        "startTime": "10:30 AM",
+        "endTime": "11:00 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S5",
+        "startTime": "11:00 AM",
+        "endTime": "11:30 AM",
+        "isAvailable": false,
+        "isExpired": false
+      },
+      {
+        "slotId": "S6",
+        "startTime": "02:00 PM",
+        "endTime": "02:30 PM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S7",
+        "startTime": "02:30 PM",
+        "endTime": "03:00 PM",
+        "isAvailable": true,
+        "isExpired": false
+      }
+    ]
+  },
+  {
+    "doctorId": "DOC008",
+    "date": "2026-07-08",
+    "slots": [
+      {
+        "slotId": "S1",
+        "startTime": "09:00 AM",
+        "endTime": "09:30 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S2",
+        "startTime": "09:30 AM",
+        "endTime": "10:00 AM",
+        "isAvailable": false,
+        "isExpired": false
+      },
+      {
+        "slotId": "S3",
+        "startTime": "10:00 AM",
+        "endTime": "10:30 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S4",
+        "startTime": "10:30 AM",
+        "endTime": "11:00 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S5",
+        "startTime": "11:00 AM",
+        "endTime": "11:30 AM",
+        "isAvailable": false,
+        "isExpired": false
+      },
+      {
+        "slotId": "S6",
+        "startTime": "02:00 PM",
+        "endTime": "02:30 PM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S7",
+        "startTime": "02:30 PM",
+        "endTime": "03:00 PM",
+        "isAvailable": true,
+        "isExpired": false
+      }
+    ]
+  },
+  {
+    "doctorId": "DOC008",
+    "date": "2026-07-09",
+    "slots": [
+      {
+        "slotId": "S1",
+        "startTime": "09:00 AM",
+        "endTime": "09:30 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S2",
+        "startTime": "09:30 AM",
+        "endTime": "10:00 AM",
+        "isAvailable": false,
+        "isExpired": false
+      },
+      {
+        "slotId": "S3",
+        "startTime": "10:00 AM",
+        "endTime": "10:30 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S4",
+        "startTime": "10:30 AM",
+        "endTime": "11:00 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S5",
+        "startTime": "11:00 AM",
+        "endTime": "11:30 AM",
+        "isAvailable": false,
+        "isExpired": false
+      },
+      {
+        "slotId": "S6",
+        "startTime": "02:00 PM",
+        "endTime": "02:30 PM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S7",
+        "startTime": "02:30 PM",
+        "endTime": "03:00 PM",
+        "isAvailable": true,
+        "isExpired": false
+      }
+    ]
+  },
+  {
+    "doctorId": "DOC008",
+    "date": "2026-07-10",
+    "slots": [
+      {
+        "slotId": "S1",
+        "startTime": "09:00 AM",
+        "endTime": "09:30 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S2",
+        "startTime": "09:30 AM",
+        "endTime": "10:00 AM",
+        "isAvailable": false,
+        "isExpired": false
+      },
+      {
+        "slotId": "S3",
+        "startTime": "10:00 AM",
+        "endTime": "10:30 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S4",
+        "startTime": "10:30 AM",
+        "endTime": "11:00 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S5",
+        "startTime": "11:00 AM",
+        "endTime": "11:30 AM",
+        "isAvailable": false,
+        "isExpired": false
+      },
+      {
+        "slotId": "S6",
+        "startTime": "02:00 PM",
+        "endTime": "02:30 PM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S7",
+        "startTime": "02:30 PM",
+        "endTime": "03:00 PM",
+        "isAvailable": true,
+        "isExpired": false
+      }
+    ]
+  },
+  {
+    "doctorId": "DOC009",
+    "date": "2026-07-04",
+    "slots": [
+      {
+        "slotId": "S1",
+        "startTime": "09:00 AM",
+        "endTime": "09:30 AM",
+        "isAvailable": true,
+        "isExpired": true
+      },
+      {
+        "slotId": "S2",
+        "startTime": "09:30 AM",
+        "endTime": "10:00 AM",
+        "isAvailable": false,
+        "isExpired": true
+      },
+      {
+        "slotId": "S3",
+        "startTime": "10:00 AM",
+        "endTime": "10:30 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S4",
+        "startTime": "10:30 AM",
+        "endTime": "11:00 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S5",
+        "startTime": "11:00 AM",
+        "endTime": "11:30 AM",
+        "isAvailable": false,
+        "isExpired": false
+      },
+      {
+        "slotId": "S6",
+        "startTime": "02:00 PM",
+        "endTime": "02:30 PM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S7",
+        "startTime": "02:30 PM",
+        "endTime": "03:00 PM",
+        "isAvailable": true,
+        "isExpired": false
+      }
+    ]
+  },
+  {
+    "doctorId": "DOC009",
+    "date": "2026-07-05",
+    "slots": [
+      {
+        "slotId": "S1",
+        "startTime": "09:00 AM",
+        "endTime": "09:30 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S2",
+        "startTime": "09:30 AM",
+        "endTime": "10:00 AM",
+        "isAvailable": false,
+        "isExpired": false
+      },
+      {
+        "slotId": "S3",
+        "startTime": "10:00 AM",
+        "endTime": "10:30 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S4",
+        "startTime": "10:30 AM",
+        "endTime": "11:00 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S5",
+        "startTime": "11:00 AM",
+        "endTime": "11:30 AM",
+        "isAvailable": false,
+        "isExpired": false
+      },
+      {
+        "slotId": "S6",
+        "startTime": "02:00 PM",
+        "endTime": "02:30 PM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S7",
+        "startTime": "02:30 PM",
+        "endTime": "03:00 PM",
+        "isAvailable": true,
+        "isExpired": false
+      }
+    ]
+  },
+  {
+    "doctorId": "DOC009",
+    "date": "2026-07-06",
+    "slots": [
+      {
+        "slotId": "S1",
+        "startTime": "09:00 AM",
+        "endTime": "09:30 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S2",
+        "startTime": "09:30 AM",
+        "endTime": "10:00 AM",
+        "isAvailable": false,
+        "isExpired": false
+      },
+      {
+        "slotId": "S3",
+        "startTime": "10:00 AM",
+        "endTime": "10:30 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S4",
+        "startTime": "10:30 AM",
+        "endTime": "11:00 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S5",
+        "startTime": "11:00 AM",
+        "endTime": "11:30 AM",
+        "isAvailable": false,
+        "isExpired": false
+      },
+      {
+        "slotId": "S6",
+        "startTime": "02:00 PM",
+        "endTime": "02:30 PM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S7",
+        "startTime": "02:30 PM",
+        "endTime": "03:00 PM",
+        "isAvailable": true,
+        "isExpired": false
+      }
+    ]
+  },
+  {
+    "doctorId": "DOC009",
+    "date": "2026-07-07",
+    "slots": [
+      {
+        "slotId": "S1",
+        "startTime": "09:00 AM",
+        "endTime": "09:30 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S2",
+        "startTime": "09:30 AM",
+        "endTime": "10:00 AM",
+        "isAvailable": false,
+        "isExpired": false
+      },
+      {
+        "slotId": "S3",
+        "startTime": "10:00 AM",
+        "endTime": "10:30 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S4",
+        "startTime": "10:30 AM",
+        "endTime": "11:00 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S5",
+        "startTime": "11:00 AM",
+        "endTime": "11:30 AM",
+        "isAvailable": false,
+        "isExpired": false
+      },
+      {
+        "slotId": "S6",
+        "startTime": "02:00 PM",
+        "endTime": "02:30 PM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S7",
+        "startTime": "02:30 PM",
+        "endTime": "03:00 PM",
+        "isAvailable": true,
+        "isExpired": false
+      }
+    ]
+  },
+  {
+    "doctorId": "DOC009",
+    "date": "2026-07-08",
+    "slots": [
+      {
+        "slotId": "S1",
+        "startTime": "09:00 AM",
+        "endTime": "09:30 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S2",
+        "startTime": "09:30 AM",
+        "endTime": "10:00 AM",
+        "isAvailable": false,
+        "isExpired": false
+      },
+      {
+        "slotId": "S3",
+        "startTime": "10:00 AM",
+        "endTime": "10:30 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S4",
+        "startTime": "10:30 AM",
+        "endTime": "11:00 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S5",
+        "startTime": "11:00 AM",
+        "endTime": "11:30 AM",
+        "isAvailable": false,
+        "isExpired": false
+      },
+      {
+        "slotId": "S6",
+        "startTime": "02:00 PM",
+        "endTime": "02:30 PM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S7",
+        "startTime": "02:30 PM",
+        "endTime": "03:00 PM",
+        "isAvailable": true,
+        "isExpired": false
+      }
+    ]
+  },
+  {
+    "doctorId": "DOC009",
+    "date": "2026-07-09",
+    "slots": [
+      {
+        "slotId": "S1",
+        "startTime": "09:00 AM",
+        "endTime": "09:30 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S2",
+        "startTime": "09:30 AM",
+        "endTime": "10:00 AM",
+        "isAvailable": false,
+        "isExpired": false
+      },
+      {
+        "slotId": "S3",
+        "startTime": "10:00 AM",
+        "endTime": "10:30 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S4",
+        "startTime": "10:30 AM",
+        "endTime": "11:00 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S5",
+        "startTime": "11:00 AM",
+        "endTime": "11:30 AM",
+        "isAvailable": false,
+        "isExpired": false
+      },
+      {
+        "slotId": "S6",
+        "startTime": "02:00 PM",
+        "endTime": "02:30 PM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S7",
+        "startTime": "02:30 PM",
+        "endTime": "03:00 PM",
+        "isAvailable": true,
+        "isExpired": false
+      }
+    ]
+  },
+  {
+    "doctorId": "DOC009",
+    "date": "2026-07-10",
+    "slots": [
+      {
+        "slotId": "S1",
+        "startTime": "09:00 AM",
+        "endTime": "09:30 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S2",
+        "startTime": "09:30 AM",
+        "endTime": "10:00 AM",
+        "isAvailable": false,
+        "isExpired": false
+      },
+      {
+        "slotId": "S3",
+        "startTime": "10:00 AM",
+        "endTime": "10:30 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S4",
+        "startTime": "10:30 AM",
+        "endTime": "11:00 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S5",
+        "startTime": "11:00 AM",
+        "endTime": "11:30 AM",
+        "isAvailable": false,
+        "isExpired": false
+      },
+      {
+        "slotId": "S6",
+        "startTime": "02:00 PM",
+        "endTime": "02:30 PM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S7",
+        "startTime": "02:30 PM",
+        "endTime": "03:00 PM",
+        "isAvailable": true,
+        "isExpired": false
+      }
+    ]
+  },
+  {
+    "doctorId": "DOC010",
+    "date": "2026-07-04",
+    "slots": [
+      {
+        "slotId": "S1",
+        "startTime": "09:00 AM",
+        "endTime": "09:30 AM",
+        "isAvailable": true,
+        "isExpired": true
+      },
+      {
+        "slotId": "S2",
+        "startTime": "09:30 AM",
+        "endTime": "10:00 AM",
+        "isAvailable": false,
+        "isExpired": true
+      },
+      {
+        "slotId": "S3",
+        "startTime": "10:00 AM",
+        "endTime": "10:30 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S4",
+        "startTime": "10:30 AM",
+        "endTime": "11:00 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S5",
+        "startTime": "11:00 AM",
+        "endTime": "11:30 AM",
+        "isAvailable": false,
+        "isExpired": false
+      },
+      {
+        "slotId": "S6",
+        "startTime": "02:00 PM",
+        "endTime": "02:30 PM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S7",
+        "startTime": "02:30 PM",
+        "endTime": "03:00 PM",
+        "isAvailable": true,
+        "isExpired": false
+      }
+    ]
+  },
+  {
+    "doctorId": "DOC010",
+    "date": "2026-07-05",
+    "slots": [
+      {
+        "slotId": "S1",
+        "startTime": "09:00 AM",
+        "endTime": "09:30 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S2",
+        "startTime": "09:30 AM",
+        "endTime": "10:00 AM",
+        "isAvailable": false,
+        "isExpired": false
+      },
+      {
+        "slotId": "S3",
+        "startTime": "10:00 AM",
+        "endTime": "10:30 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S4",
+        "startTime": "10:30 AM",
+        "endTime": "11:00 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S5",
+        "startTime": "11:00 AM",
+        "endTime": "11:30 AM",
+        "isAvailable": false,
+        "isExpired": false
+      },
+      {
+        "slotId": "S6",
+        "startTime": "02:00 PM",
+        "endTime": "02:30 PM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S7",
+        "startTime": "02:30 PM",
+        "endTime": "03:00 PM",
+        "isAvailable": true,
+        "isExpired": false
+      }
+    ]
+  },
+  {
+    "doctorId": "DOC010",
+    "date": "2026-07-06",
+    "slots": [
+      {
+        "slotId": "S1",
+        "startTime": "09:00 AM",
+        "endTime": "09:30 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S2",
+        "startTime": "09:30 AM",
+        "endTime": "10:00 AM",
+        "isAvailable": false,
+        "isExpired": false
+      },
+      {
+        "slotId": "S3",
+        "startTime": "10:00 AM",
+        "endTime": "10:30 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S4",
+        "startTime": "10:30 AM",
+        "endTime": "11:00 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S5",
+        "startTime": "11:00 AM",
+        "endTime": "11:30 AM",
+        "isAvailable": false,
+        "isExpired": false
+      },
+      {
+        "slotId": "S6",
+        "startTime": "02:00 PM",
+        "endTime": "02:30 PM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S7",
+        "startTime": "02:30 PM",
+        "endTime": "03:00 PM",
+        "isAvailable": true,
+        "isExpired": false
+      }
+    ]
+  },
+  {
+    "doctorId": "DOC010",
+    "date": "2026-07-07",
+    "slots": [
+      {
+        "slotId": "S1",
+        "startTime": "09:00 AM",
+        "endTime": "09:30 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S2",
+        "startTime": "09:30 AM",
+        "endTime": "10:00 AM",
+        "isAvailable": false,
+        "isExpired": false
+      },
+      {
+        "slotId": "S3",
+        "startTime": "10:00 AM",
+        "endTime": "10:30 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S4",
+        "startTime": "10:30 AM",
+        "endTime": "11:00 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S5",
+        "startTime": "11:00 AM",
+        "endTime": "11:30 AM",
+        "isAvailable": false,
+        "isExpired": false
+      },
+      {
+        "slotId": "S6",
+        "startTime": "02:00 PM",
+        "endTime": "02:30 PM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S7",
+        "startTime": "02:30 PM",
+        "endTime": "03:00 PM",
+        "isAvailable": true,
+        "isExpired": false
+      }
+    ]
+  },
+  {
+    "doctorId": "DOC010",
+    "date": "2026-07-08",
+    "slots": [
+      {
+        "slotId": "S1",
+        "startTime": "09:00 AM",
+        "endTime": "09:30 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S2",
+        "startTime": "09:30 AM",
+        "endTime": "10:00 AM",
+        "isAvailable": false,
+        "isExpired": false
+      },
+      {
+        "slotId": "S3",
+        "startTime": "10:00 AM",
+        "endTime": "10:30 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S4",
+        "startTime": "10:30 AM",
+        "endTime": "11:00 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S5",
+        "startTime": "11:00 AM",
+        "endTime": "11:30 AM",
+        "isAvailable": false,
+        "isExpired": false
+      },
+      {
+        "slotId": "S6",
+        "startTime": "02:00 PM",
+        "endTime": "02:30 PM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S7",
+        "startTime": "02:30 PM",
+        "endTime": "03:00 PM",
+        "isAvailable": true,
+        "isExpired": false
+      }
+    ]
+  },
+  {
+    "doctorId": "DOC010",
+    "date": "2026-07-09",
+    "slots": [
+      {
+        "slotId": "S1",
+        "startTime": "09:00 AM",
+        "endTime": "09:30 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S2",
+        "startTime": "09:30 AM",
+        "endTime": "10:00 AM",
+        "isAvailable": false,
+        "isExpired": false
+      },
+      {
+        "slotId": "S3",
+        "startTime": "10:00 AM",
+        "endTime": "10:30 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S4",
+        "startTime": "10:30 AM",
+        "endTime": "11:00 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S5",
+        "startTime": "11:00 AM",
+        "endTime": "11:30 AM",
+        "isAvailable": false,
+        "isExpired": false
+      },
+      {
+        "slotId": "S6",
+        "startTime": "02:00 PM",
+        "endTime": "02:30 PM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S7",
+        "startTime": "02:30 PM",
+        "endTime": "03:00 PM",
+        "isAvailable": true,
+        "isExpired": false
+      }
+    ]
+  },
+  {
+    "doctorId": "DOC010",
+    "date": "2026-07-10",
+    "slots": [
+      {
+        "slotId": "S1",
+        "startTime": "09:00 AM",
+        "endTime": "09:30 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S2",
+        "startTime": "09:30 AM",
+        "endTime": "10:00 AM",
+        "isAvailable": false,
+        "isExpired": false
+      },
+      {
+        "slotId": "S3",
+        "startTime": "10:00 AM",
+        "endTime": "10:30 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S4",
+        "startTime": "10:30 AM",
+        "endTime": "11:00 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S5",
+        "startTime": "11:00 AM",
+        "endTime": "11:30 AM",
+        "isAvailable": false,
+        "isExpired": false
+      },
+      {
+        "slotId": "S6",
+        "startTime": "02:00 PM",
+        "endTime": "02:30 PM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S7",
+        "startTime": "02:30 PM",
+        "endTime": "03:00 PM",
+        "isAvailable": true,
+        "isExpired": false
+      }
+    ]
+  },
+  {
+    "doctorId": "DOC011",
+    "date": "2026-07-04",
+    "slots": [
+      {
+        "slotId": "S1",
+        "startTime": "09:00 AM",
+        "endTime": "09:30 AM",
+        "isAvailable": true,
+        "isExpired": true
+      },
+      {
+        "slotId": "S2",
+        "startTime": "09:30 AM",
+        "endTime": "10:00 AM",
+        "isAvailable": false,
+        "isExpired": true
+      },
+      {
+        "slotId": "S3",
+        "startTime": "10:00 AM",
+        "endTime": "10:30 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S4",
+        "startTime": "10:30 AM",
+        "endTime": "11:00 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S5",
+        "startTime": "11:00 AM",
+        "endTime": "11:30 AM",
+        "isAvailable": false,
+        "isExpired": false
+      },
+      {
+        "slotId": "S6",
+        "startTime": "02:00 PM",
+        "endTime": "02:30 PM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S7",
+        "startTime": "02:30 PM",
+        "endTime": "03:00 PM",
+        "isAvailable": true,
+        "isExpired": false
+      }
+    ]
+  },
+  {
+    "doctorId": "DOC011",
+    "date": "2026-07-05",
+    "slots": [
+      {
+        "slotId": "S1",
+        "startTime": "09:00 AM",
+        "endTime": "09:30 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S2",
+        "startTime": "09:30 AM",
+        "endTime": "10:00 AM",
+        "isAvailable": false,
+        "isExpired": false
+      },
+      {
+        "slotId": "S3",
+        "startTime": "10:00 AM",
+        "endTime": "10:30 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S4",
+        "startTime": "10:30 AM",
+        "endTime": "11:00 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S5",
+        "startTime": "11:00 AM",
+        "endTime": "11:30 AM",
+        "isAvailable": false,
+        "isExpired": false
+      },
+      {
+        "slotId": "S6",
+        "startTime": "02:00 PM",
+        "endTime": "02:30 PM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S7",
+        "startTime": "02:30 PM",
+        "endTime": "03:00 PM",
+        "isAvailable": true,
+        "isExpired": false
+      }
+    ]
+  },
+  {
+    "doctorId": "DOC011",
+    "date": "2026-07-06",
+    "slots": [
+      {
+        "slotId": "S1",
+        "startTime": "09:00 AM",
+        "endTime": "09:30 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S2",
+        "startTime": "09:30 AM",
+        "endTime": "10:00 AM",
+        "isAvailable": false,
+        "isExpired": false
+      },
+      {
+        "slotId": "S3",
+        "startTime": "10:00 AM",
+        "endTime": "10:30 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S4",
+        "startTime": "10:30 AM",
+        "endTime": "11:00 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S5",
+        "startTime": "11:00 AM",
+        "endTime": "11:30 AM",
+        "isAvailable": false,
+        "isExpired": false
+      },
+      {
+        "slotId": "S6",
+        "startTime": "02:00 PM",
+        "endTime": "02:30 PM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S7",
+        "startTime": "02:30 PM",
+        "endTime": "03:00 PM",
+        "isAvailable": true,
+        "isExpired": false
+      }
+    ]
+  },
+  {
+    "doctorId": "DOC011",
+    "date": "2026-07-07",
+    "slots": [
+      {
+        "slotId": "S1",
+        "startTime": "09:00 AM",
+        "endTime": "09:30 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S2",
+        "startTime": "09:30 AM",
+        "endTime": "10:00 AM",
+        "isAvailable": false,
+        "isExpired": false
+      },
+      {
+        "slotId": "S3",
+        "startTime": "10:00 AM",
+        "endTime": "10:30 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S4",
+        "startTime": "10:30 AM",
+        "endTime": "11:00 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S5",
+        "startTime": "11:00 AM",
+        "endTime": "11:30 AM",
+        "isAvailable": false,
+        "isExpired": false
+      },
+      {
+        "slotId": "S6",
+        "startTime": "02:00 PM",
+        "endTime": "02:30 PM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S7",
+        "startTime": "02:30 PM",
+        "endTime": "03:00 PM",
+        "isAvailable": true,
+        "isExpired": false
+      }
+    ]
+  },
+  {
+    "doctorId": "DOC011",
+    "date": "2026-07-08",
+    "slots": [
+      {
+        "slotId": "S1",
+        "startTime": "09:00 AM",
+        "endTime": "09:30 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S2",
+        "startTime": "09:30 AM",
+        "endTime": "10:00 AM",
+        "isAvailable": false,
+        "isExpired": false
+      },
+      {
+        "slotId": "S3",
+        "startTime": "10:00 AM",
+        "endTime": "10:30 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S4",
+        "startTime": "10:30 AM",
+        "endTime": "11:00 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S5",
+        "startTime": "11:00 AM",
+        "endTime": "11:30 AM",
+        "isAvailable": false,
+        "isExpired": false
+      },
+      {
+        "slotId": "S6",
+        "startTime": "02:00 PM",
+        "endTime": "02:30 PM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S7",
+        "startTime": "02:30 PM",
+        "endTime": "03:00 PM",
+        "isAvailable": true,
+        "isExpired": false
+      }
+    ]
+  },
+  {
+    "doctorId": "DOC011",
+    "date": "2026-07-09",
+    "slots": [
+      {
+        "slotId": "S1",
+        "startTime": "09:00 AM",
+        "endTime": "09:30 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S2",
+        "startTime": "09:30 AM",
+        "endTime": "10:00 AM",
+        "isAvailable": false,
+        "isExpired": false
+      },
+      {
+        "slotId": "S3",
+        "startTime": "10:00 AM",
+        "endTime": "10:30 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S4",
+        "startTime": "10:30 AM",
+        "endTime": "11:00 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S5",
+        "startTime": "11:00 AM",
+        "endTime": "11:30 AM",
+        "isAvailable": false,
+        "isExpired": false
+      },
+      {
+        "slotId": "S6",
+        "startTime": "02:00 PM",
+        "endTime": "02:30 PM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S7",
+        "startTime": "02:30 PM",
+        "endTime": "03:00 PM",
+        "isAvailable": true,
+        "isExpired": false
+      }
+    ]
+  },
+  {
+    "doctorId": "DOC011",
+    "date": "2026-07-10",
+    "slots": [
+      {
+        "slotId": "S1",
+        "startTime": "09:00 AM",
+        "endTime": "09:30 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S2",
+        "startTime": "09:30 AM",
+        "endTime": "10:00 AM",
+        "isAvailable": false,
+        "isExpired": false
+      },
+      {
+        "slotId": "S3",
+        "startTime": "10:00 AM",
+        "endTime": "10:30 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S4",
+        "startTime": "10:30 AM",
+        "endTime": "11:00 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S5",
+        "startTime": "11:00 AM",
+        "endTime": "11:30 AM",
+        "isAvailable": false,
+        "isExpired": false
+      },
+      {
+        "slotId": "S6",
+        "startTime": "02:00 PM",
+        "endTime": "02:30 PM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S7",
+        "startTime": "02:30 PM",
+        "endTime": "03:00 PM",
+        "isAvailable": true,
+        "isExpired": false
+      }
+    ]
+  },
+  {
+    "doctorId": "DOC012",
+    "date": "2026-07-04",
+    "slots": [
+      {
+        "slotId": "S1",
+        "startTime": "09:00 AM",
+        "endTime": "09:30 AM",
+        "isAvailable": true,
+        "isExpired": true
+      },
+      {
+        "slotId": "S2",
+        "startTime": "09:30 AM",
+        "endTime": "10:00 AM",
+        "isAvailable": false,
+        "isExpired": true
+      },
+      {
+        "slotId": "S3",
+        "startTime": "10:00 AM",
+        "endTime": "10:30 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S4",
+        "startTime": "10:30 AM",
+        "endTime": "11:00 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S5",
+        "startTime": "11:00 AM",
+        "endTime": "11:30 AM",
+        "isAvailable": false,
+        "isExpired": false
+      },
+      {
+        "slotId": "S6",
+        "startTime": "02:00 PM",
+        "endTime": "02:30 PM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S7",
+        "startTime": "02:30 PM",
+        "endTime": "03:00 PM",
+        "isAvailable": true,
+        "isExpired": false
+      }
+    ]
+  },
+  {
+    "doctorId": "DOC012",
+    "date": "2026-07-05",
+    "slots": [
+      {
+        "slotId": "S1",
+        "startTime": "09:00 AM",
+        "endTime": "09:30 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S2",
+        "startTime": "09:30 AM",
+        "endTime": "10:00 AM",
+        "isAvailable": false,
+        "isExpired": false
+      },
+      {
+        "slotId": "S3",
+        "startTime": "10:00 AM",
+        "endTime": "10:30 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S4",
+        "startTime": "10:30 AM",
+        "endTime": "11:00 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S5",
+        "startTime": "11:00 AM",
+        "endTime": "11:30 AM",
+        "isAvailable": false,
+        "isExpired": false
+      },
+      {
+        "slotId": "S6",
+        "startTime": "02:00 PM",
+        "endTime": "02:30 PM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S7",
+        "startTime": "02:30 PM",
+        "endTime": "03:00 PM",
+        "isAvailable": true,
+        "isExpired": false
+      }
+    ]
+  },
+  {
+    "doctorId": "DOC012",
+    "date": "2026-07-06",
+    "slots": [
+      {
+        "slotId": "S1",
+        "startTime": "09:00 AM",
+        "endTime": "09:30 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S2",
+        "startTime": "09:30 AM",
+        "endTime": "10:00 AM",
+        "isAvailable": false,
+        "isExpired": false
+      },
+      {
+        "slotId": "S3",
+        "startTime": "10:00 AM",
+        "endTime": "10:30 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S4",
+        "startTime": "10:30 AM",
+        "endTime": "11:00 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S5",
+        "startTime": "11:00 AM",
+        "endTime": "11:30 AM",
+        "isAvailable": false,
+        "isExpired": false
+      },
+      {
+        "slotId": "S6",
+        "startTime": "02:00 PM",
+        "endTime": "02:30 PM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S7",
+        "startTime": "02:30 PM",
+        "endTime": "03:00 PM",
+        "isAvailable": true,
+        "isExpired": false
+      }
+    ]
+  },
+  {
+    "doctorId": "DOC012",
+    "date": "2026-07-07",
+    "slots": [
+      {
+        "slotId": "S1",
+        "startTime": "09:00 AM",
+        "endTime": "09:30 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S2",
+        "startTime": "09:30 AM",
+        "endTime": "10:00 AM",
+        "isAvailable": false,
+        "isExpired": false
+      },
+      {
+        "slotId": "S3",
+        "startTime": "10:00 AM",
+        "endTime": "10:30 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S4",
+        "startTime": "10:30 AM",
+        "endTime": "11:00 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S5",
+        "startTime": "11:00 AM",
+        "endTime": "11:30 AM",
+        "isAvailable": false,
+        "isExpired": false
+      },
+      {
+        "slotId": "S6",
+        "startTime": "02:00 PM",
+        "endTime": "02:30 PM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S7",
+        "startTime": "02:30 PM",
+        "endTime": "03:00 PM",
+        "isAvailable": true,
+        "isExpired": false
+      }
+    ]
+  },
+  {
+    "doctorId": "DOC012",
+    "date": "2026-07-08",
+    "slots": [
+      {
+        "slotId": "S1",
+        "startTime": "09:00 AM",
+        "endTime": "09:30 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S2",
+        "startTime": "09:30 AM",
+        "endTime": "10:00 AM",
+        "isAvailable": false,
+        "isExpired": false
+      },
+      {
+        "slotId": "S3",
+        "startTime": "10:00 AM",
+        "endTime": "10:30 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S4",
+        "startTime": "10:30 AM",
+        "endTime": "11:00 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S5",
+        "startTime": "11:00 AM",
+        "endTime": "11:30 AM",
+        "isAvailable": false,
+        "isExpired": false
+      },
+      {
+        "slotId": "S6",
+        "startTime": "02:00 PM",
+        "endTime": "02:30 PM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S7",
+        "startTime": "02:30 PM",
+        "endTime": "03:00 PM",
+        "isAvailable": true,
+        "isExpired": false
+      }
+    ]
+  },
+  {
+    "doctorId": "DOC012",
+    "date": "2026-07-09",
+    "slots": [
+      {
+        "slotId": "S1",
+        "startTime": "09:00 AM",
+        "endTime": "09:30 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S2",
+        "startTime": "09:30 AM",
+        "endTime": "10:00 AM",
+        "isAvailable": false,
+        "isExpired": false
+      },
+      {
+        "slotId": "S3",
+        "startTime": "10:00 AM",
+        "endTime": "10:30 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S4",
+        "startTime": "10:30 AM",
+        "endTime": "11:00 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S5",
+        "startTime": "11:00 AM",
+        "endTime": "11:30 AM",
+        "isAvailable": false,
+        "isExpired": false
+      },
+      {
+        "slotId": "S6",
+        "startTime": "02:00 PM",
+        "endTime": "02:30 PM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S7",
+        "startTime": "02:30 PM",
+        "endTime": "03:00 PM",
+        "isAvailable": true,
+        "isExpired": false
+      }
+    ]
+  },
+  {
+    "doctorId": "DOC012",
+    "date": "2026-07-10",
+    "slots": [
+      {
+        "slotId": "S1",
+        "startTime": "09:00 AM",
+        "endTime": "09:30 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S2",
+        "startTime": "09:30 AM",
+        "endTime": "10:00 AM",
+        "isAvailable": false,
+        "isExpired": false
+      },
+      {
+        "slotId": "S3",
+        "startTime": "10:00 AM",
+        "endTime": "10:30 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S4",
+        "startTime": "10:30 AM",
+        "endTime": "11:00 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S5",
+        "startTime": "11:00 AM",
+        "endTime": "11:30 AM",
+        "isAvailable": false,
+        "isExpired": false
+      },
+      {
+        "slotId": "S6",
+        "startTime": "02:00 PM",
+        "endTime": "02:30 PM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S7",
+        "startTime": "02:30 PM",
+        "endTime": "03:00 PM",
+        "isAvailable": true,
+        "isExpired": false
+      }
+    ]
+  },
+  {
+    "doctorId": "DOC013",
+    "date": "2026-07-04",
+    "slots": [
+      {
+        "slotId": "S1",
+        "startTime": "09:00 AM",
+        "endTime": "09:30 AM",
+        "isAvailable": true,
+        "isExpired": true
+      },
+      {
+        "slotId": "S2",
+        "startTime": "09:30 AM",
+        "endTime": "10:00 AM",
+        "isAvailable": false,
+        "isExpired": true
+      },
+      {
+        "slotId": "S3",
+        "startTime": "10:00 AM",
+        "endTime": "10:30 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S4",
+        "startTime": "10:30 AM",
+        "endTime": "11:00 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S5",
+        "startTime": "11:00 AM",
+        "endTime": "11:30 AM",
+        "isAvailable": false,
+        "isExpired": false
+      },
+      {
+        "slotId": "S6",
+        "startTime": "02:00 PM",
+        "endTime": "02:30 PM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S7",
+        "startTime": "02:30 PM",
+        "endTime": "03:00 PM",
+        "isAvailable": true,
+        "isExpired": false
+      }
+    ]
+  },
+  {
+    "doctorId": "DOC013",
+    "date": "2026-07-05",
+    "slots": [
+      {
+        "slotId": "S1",
+        "startTime": "09:00 AM",
+        "endTime": "09:30 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S2",
+        "startTime": "09:30 AM",
+        "endTime": "10:00 AM",
+        "isAvailable": false,
+        "isExpired": false
+      },
+      {
+        "slotId": "S3",
+        "startTime": "10:00 AM",
+        "endTime": "10:30 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S4",
+        "startTime": "10:30 AM",
+        "endTime": "11:00 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S5",
+        "startTime": "11:00 AM",
+        "endTime": "11:30 AM",
+        "isAvailable": false,
+        "isExpired": false
+      },
+      {
+        "slotId": "S6",
+        "startTime": "02:00 PM",
+        "endTime": "02:30 PM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S7",
+        "startTime": "02:30 PM",
+        "endTime": "03:00 PM",
+        "isAvailable": true,
+        "isExpired": false
+      }
+    ]
+  },
+  {
+    "doctorId": "DOC013",
+    "date": "2026-07-06",
+    "slots": [
+      {
+        "slotId": "S1",
+        "startTime": "09:00 AM",
+        "endTime": "09:30 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S2",
+        "startTime": "09:30 AM",
+        "endTime": "10:00 AM",
+        "isAvailable": false,
+        "isExpired": false
+      },
+      {
+        "slotId": "S3",
+        "startTime": "10:00 AM",
+        "endTime": "10:30 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S4",
+        "startTime": "10:30 AM",
+        "endTime": "11:00 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S5",
+        "startTime": "11:00 AM",
+        "endTime": "11:30 AM",
+        "isAvailable": false,
+        "isExpired": false
+      },
+      {
+        "slotId": "S6",
+        "startTime": "02:00 PM",
+        "endTime": "02:30 PM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S7",
+        "startTime": "02:30 PM",
+        "endTime": "03:00 PM",
+        "isAvailable": true,
+        "isExpired": false
+      }
+    ]
+  },
+  {
+    "doctorId": "DOC013",
+    "date": "2026-07-07",
+    "slots": [
+      {
+        "slotId": "S1",
+        "startTime": "09:00 AM",
+        "endTime": "09:30 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S2",
+        "startTime": "09:30 AM",
+        "endTime": "10:00 AM",
+        "isAvailable": false,
+        "isExpired": false
+      },
+      {
+        "slotId": "S3",
+        "startTime": "10:00 AM",
+        "endTime": "10:30 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S4",
+        "startTime": "10:30 AM",
+        "endTime": "11:00 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S5",
+        "startTime": "11:00 AM",
+        "endTime": "11:30 AM",
+        "isAvailable": false,
+        "isExpired": false
+      },
+      {
+        "slotId": "S6",
+        "startTime": "02:00 PM",
+        "endTime": "02:30 PM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S7",
+        "startTime": "02:30 PM",
+        "endTime": "03:00 PM",
+        "isAvailable": true,
+        "isExpired": false
+      }
+    ]
+  },
+  {
+    "doctorId": "DOC013",
+    "date": "2026-07-08",
+    "slots": [
+      {
+        "slotId": "S1",
+        "startTime": "09:00 AM",
+        "endTime": "09:30 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S2",
+        "startTime": "09:30 AM",
+        "endTime": "10:00 AM",
+        "isAvailable": false,
+        "isExpired": false
+      },
+      {
+        "slotId": "S3",
+        "startTime": "10:00 AM",
+        "endTime": "10:30 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S4",
+        "startTime": "10:30 AM",
+        "endTime": "11:00 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S5",
+        "startTime": "11:00 AM",
+        "endTime": "11:30 AM",
+        "isAvailable": false,
+        "isExpired": false
+      },
+      {
+        "slotId": "S6",
+        "startTime": "02:00 PM",
+        "endTime": "02:30 PM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S7",
+        "startTime": "02:30 PM",
+        "endTime": "03:00 PM",
+        "isAvailable": true,
+        "isExpired": false
+      }
+    ]
+  },
+  {
+    "doctorId": "DOC013",
+    "date": "2026-07-09",
+    "slots": [
+      {
+        "slotId": "S1",
+        "startTime": "09:00 AM",
+        "endTime": "09:30 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S2",
+        "startTime": "09:30 AM",
+        "endTime": "10:00 AM",
+        "isAvailable": false,
+        "isExpired": false
+      },
+      {
+        "slotId": "S3",
+        "startTime": "10:00 AM",
+        "endTime": "10:30 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S4",
+        "startTime": "10:30 AM",
+        "endTime": "11:00 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S5",
+        "startTime": "11:00 AM",
+        "endTime": "11:30 AM",
+        "isAvailable": false,
+        "isExpired": false
+      },
+      {
+        "slotId": "S6",
+        "startTime": "02:00 PM",
+        "endTime": "02:30 PM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S7",
+        "startTime": "02:30 PM",
+        "endTime": "03:00 PM",
+        "isAvailable": true,
+        "isExpired": false
+      }
+    ]
+  },
+  {
+    "doctorId": "DOC013",
+    "date": "2026-07-10",
+    "slots": [
+      {
+        "slotId": "S1",
+        "startTime": "09:00 AM",
+        "endTime": "09:30 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S2",
+        "startTime": "09:30 AM",
+        "endTime": "10:00 AM",
+        "isAvailable": false,
+        "isExpired": false
+      },
+      {
+        "slotId": "S3",
+        "startTime": "10:00 AM",
+        "endTime": "10:30 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S4",
+        "startTime": "10:30 AM",
+        "endTime": "11:00 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S5",
+        "startTime": "11:00 AM",
+        "endTime": "11:30 AM",
+        "isAvailable": false,
+        "isExpired": false
+      },
+      {
+        "slotId": "S6",
+        "startTime": "02:00 PM",
+        "endTime": "02:30 PM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S7",
+        "startTime": "02:30 PM",
+        "endTime": "03:00 PM",
+        "isAvailable": true,
+        "isExpired": false
+      }
+    ]
+  },
+  {
+    "doctorId": "DOC014",
+    "date": "2026-07-04",
+    "slots": [
+      {
+        "slotId": "S1",
+        "startTime": "09:00 AM",
+        "endTime": "09:30 AM",
+        "isAvailable": true,
+        "isExpired": true
+      },
+      {
+        "slotId": "S2",
+        "startTime": "09:30 AM",
+        "endTime": "10:00 AM",
+        "isAvailable": false,
+        "isExpired": true
+      },
+      {
+        "slotId": "S3",
+        "startTime": "10:00 AM",
+        "endTime": "10:30 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S4",
+        "startTime": "10:30 AM",
+        "endTime": "11:00 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S5",
+        "startTime": "11:00 AM",
+        "endTime": "11:30 AM",
+        "isAvailable": false,
+        "isExpired": false
+      },
+      {
+        "slotId": "S6",
+        "startTime": "02:00 PM",
+        "endTime": "02:30 PM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S7",
+        "startTime": "02:30 PM",
+        "endTime": "03:00 PM",
+        "isAvailable": true,
+        "isExpired": false
+      }
+    ]
+  },
+  {
+    "doctorId": "DOC014",
+    "date": "2026-07-05",
+    "slots": [
+      {
+        "slotId": "S1",
+        "startTime": "09:00 AM",
+        "endTime": "09:30 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S2",
+        "startTime": "09:30 AM",
+        "endTime": "10:00 AM",
+        "isAvailable": false,
+        "isExpired": false
+      },
+      {
+        "slotId": "S3",
+        "startTime": "10:00 AM",
+        "endTime": "10:30 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S4",
+        "startTime": "10:30 AM",
+        "endTime": "11:00 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S5",
+        "startTime": "11:00 AM",
+        "endTime": "11:30 AM",
+        "isAvailable": false,
+        "isExpired": false
+      },
+      {
+        "slotId": "S6",
+        "startTime": "02:00 PM",
+        "endTime": "02:30 PM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S7",
+        "startTime": "02:30 PM",
+        "endTime": "03:00 PM",
+        "isAvailable": true,
+        "isExpired": false
+      }
+    ]
+  },
+  {
+    "doctorId": "DOC014",
+    "date": "2026-07-06",
+    "slots": [
+      {
+        "slotId": "S1",
+        "startTime": "09:00 AM",
+        "endTime": "09:30 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S2",
+        "startTime": "09:30 AM",
+        "endTime": "10:00 AM",
+        "isAvailable": false,
+        "isExpired": false
+      },
+      {
+        "slotId": "S3",
+        "startTime": "10:00 AM",
+        "endTime": "10:30 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S4",
+        "startTime": "10:30 AM",
+        "endTime": "11:00 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S5",
+        "startTime": "11:00 AM",
+        "endTime": "11:30 AM",
+        "isAvailable": false,
+        "isExpired": false
+      },
+      {
+        "slotId": "S6",
+        "startTime": "02:00 PM",
+        "endTime": "02:30 PM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S7",
+        "startTime": "02:30 PM",
+        "endTime": "03:00 PM",
+        "isAvailable": true,
+        "isExpired": false
+      }
+    ]
+  },
+  {
+    "doctorId": "DOC014",
+    "date": "2026-07-07",
+    "slots": [
+      {
+        "slotId": "S1",
+        "startTime": "09:00 AM",
+        "endTime": "09:30 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S2",
+        "startTime": "09:30 AM",
+        "endTime": "10:00 AM",
+        "isAvailable": false,
+        "isExpired": false
+      },
+      {
+        "slotId": "S3",
+        "startTime": "10:00 AM",
+        "endTime": "10:30 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S4",
+        "startTime": "10:30 AM",
+        "endTime": "11:00 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S5",
+        "startTime": "11:00 AM",
+        "endTime": "11:30 AM",
+        "isAvailable": false,
+        "isExpired": false
+      },
+      {
+        "slotId": "S6",
+        "startTime": "02:00 PM",
+        "endTime": "02:30 PM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S7",
+        "startTime": "02:30 PM",
+        "endTime": "03:00 PM",
+        "isAvailable": true,
+        "isExpired": false
+      }
+    ]
+  },
+  {
+    "doctorId": "DOC014",
+    "date": "2026-07-08",
+    "slots": [
+      {
+        "slotId": "S1",
+        "startTime": "09:00 AM",
+        "endTime": "09:30 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S2",
+        "startTime": "09:30 AM",
+        "endTime": "10:00 AM",
+        "isAvailable": false,
+        "isExpired": false
+      },
+      {
+        "slotId": "S3",
+        "startTime": "10:00 AM",
+        "endTime": "10:30 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S4",
+        "startTime": "10:30 AM",
+        "endTime": "11:00 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S5",
+        "startTime": "11:00 AM",
+        "endTime": "11:30 AM",
+        "isAvailable": false,
+        "isExpired": false
+      },
+      {
+        "slotId": "S6",
+        "startTime": "02:00 PM",
+        "endTime": "02:30 PM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S7",
+        "startTime": "02:30 PM",
+        "endTime": "03:00 PM",
+        "isAvailable": true,
+        "isExpired": false
+      }
+    ]
+  },
+  {
+    "doctorId": "DOC014",
+    "date": "2026-07-09",
+    "slots": [
+      {
+        "slotId": "S1",
+        "startTime": "09:00 AM",
+        "endTime": "09:30 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S2",
+        "startTime": "09:30 AM",
+        "endTime": "10:00 AM",
+        "isAvailable": false,
+        "isExpired": false
+      },
+      {
+        "slotId": "S3",
+        "startTime": "10:00 AM",
+        "endTime": "10:30 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S4",
+        "startTime": "10:30 AM",
+        "endTime": "11:00 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S5",
+        "startTime": "11:00 AM",
+        "endTime": "11:30 AM",
+        "isAvailable": false,
+        "isExpired": false
+      },
+      {
+        "slotId": "S6",
+        "startTime": "02:00 PM",
+        "endTime": "02:30 PM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S7",
+        "startTime": "02:30 PM",
+        "endTime": "03:00 PM",
+        "isAvailable": true,
+        "isExpired": false
+      }
+    ]
+  },
+  {
+    "doctorId": "DOC014",
+    "date": "2026-07-10",
+    "slots": [
+      {
+        "slotId": "S1",
+        "startTime": "09:00 AM",
+        "endTime": "09:30 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S2",
+        "startTime": "09:30 AM",
+        "endTime": "10:00 AM",
+        "isAvailable": false,
+        "isExpired": false
+      },
+      {
+        "slotId": "S3",
+        "startTime": "10:00 AM",
+        "endTime": "10:30 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S4",
+        "startTime": "10:30 AM",
+        "endTime": "11:00 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S5",
+        "startTime": "11:00 AM",
+        "endTime": "11:30 AM",
+        "isAvailable": false,
+        "isExpired": false
+      },
+      {
+        "slotId": "S6",
+        "startTime": "02:00 PM",
+        "endTime": "02:30 PM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S7",
+        "startTime": "02:30 PM",
+        "endTime": "03:00 PM",
+        "isAvailable": true,
+        "isExpired": false
+      }
+    ]
+  },
+  {
+    "doctorId": "DOC015",
+    "date": "2026-07-04",
+    "slots": [
+      {
+        "slotId": "S1",
+        "startTime": "09:00 AM",
+        "endTime": "09:30 AM",
+        "isAvailable": true,
+        "isExpired": true
+      },
+      {
+        "slotId": "S2",
+        "startTime": "09:30 AM",
+        "endTime": "10:00 AM",
+        "isAvailable": false,
+        "isExpired": true
+      },
+      {
+        "slotId": "S3",
+        "startTime": "10:00 AM",
+        "endTime": "10:30 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S4",
+        "startTime": "10:30 AM",
+        "endTime": "11:00 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S5",
+        "startTime": "11:00 AM",
+        "endTime": "11:30 AM",
+        "isAvailable": false,
+        "isExpired": false
+      },
+      {
+        "slotId": "S6",
+        "startTime": "02:00 PM",
+        "endTime": "02:30 PM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S7",
+        "startTime": "02:30 PM",
+        "endTime": "03:00 PM",
+        "isAvailable": true,
+        "isExpired": false
+      }
+    ]
+  },
+  {
+    "doctorId": "DOC015",
+    "date": "2026-07-05",
+    "slots": [
+      {
+        "slotId": "S1",
+        "startTime": "09:00 AM",
+        "endTime": "09:30 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S2",
+        "startTime": "09:30 AM",
+        "endTime": "10:00 AM",
+        "isAvailable": false,
+        "isExpired": false
+      },
+      {
+        "slotId": "S3",
+        "startTime": "10:00 AM",
+        "endTime": "10:30 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S4",
+        "startTime": "10:30 AM",
+        "endTime": "11:00 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S5",
+        "startTime": "11:00 AM",
+        "endTime": "11:30 AM",
+        "isAvailable": false,
+        "isExpired": false
+      },
+      {
+        "slotId": "S6",
+        "startTime": "02:00 PM",
+        "endTime": "02:30 PM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S7",
+        "startTime": "02:30 PM",
+        "endTime": "03:00 PM",
+        "isAvailable": true,
+        "isExpired": false
+      }
+    ]
+  },
+  {
+    "doctorId": "DOC015",
+    "date": "2026-07-06",
+    "slots": [
+      {
+        "slotId": "S1",
+        "startTime": "09:00 AM",
+        "endTime": "09:30 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S2",
+        "startTime": "09:30 AM",
+        "endTime": "10:00 AM",
+        "isAvailable": false,
+        "isExpired": false
+      },
+      {
+        "slotId": "S3",
+        "startTime": "10:00 AM",
+        "endTime": "10:30 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S4",
+        "startTime": "10:30 AM",
+        "endTime": "11:00 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S5",
+        "startTime": "11:00 AM",
+        "endTime": "11:30 AM",
+        "isAvailable": false,
+        "isExpired": false
+      },
+      {
+        "slotId": "S6",
+        "startTime": "02:00 PM",
+        "endTime": "02:30 PM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S7",
+        "startTime": "02:30 PM",
+        "endTime": "03:00 PM",
+        "isAvailable": true,
+        "isExpired": false
+      }
+    ]
+  },
+  {
+    "doctorId": "DOC015",
+    "date": "2026-07-07",
+    "slots": [
+      {
+        "slotId": "S1",
+        "startTime": "09:00 AM",
+        "endTime": "09:30 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S2",
+        "startTime": "09:30 AM",
+        "endTime": "10:00 AM",
+        "isAvailable": false,
+        "isExpired": false
+      },
+      {
+        "slotId": "S3",
+        "startTime": "10:00 AM",
+        "endTime": "10:30 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S4",
+        "startTime": "10:30 AM",
+        "endTime": "11:00 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S5",
+        "startTime": "11:00 AM",
+        "endTime": "11:30 AM",
+        "isAvailable": false,
+        "isExpired": false
+      },
+      {
+        "slotId": "S6",
+        "startTime": "02:00 PM",
+        "endTime": "02:30 PM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S7",
+        "startTime": "02:30 PM",
+        "endTime": "03:00 PM",
+        "isAvailable": true,
+        "isExpired": false
+      }
+    ]
+  },
+  {
+    "doctorId": "DOC015",
+    "date": "2026-07-08",
+    "slots": [
+      {
+        "slotId": "S1",
+        "startTime": "09:00 AM",
+        "endTime": "09:30 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S2",
+        "startTime": "09:30 AM",
+        "endTime": "10:00 AM",
+        "isAvailable": false,
+        "isExpired": false
+      },
+      {
+        "slotId": "S3",
+        "startTime": "10:00 AM",
+        "endTime": "10:30 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S4",
+        "startTime": "10:30 AM",
+        "endTime": "11:00 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S5",
+        "startTime": "11:00 AM",
+        "endTime": "11:30 AM",
+        "isAvailable": false,
+        "isExpired": false
+      },
+      {
+        "slotId": "S6",
+        "startTime": "02:00 PM",
+        "endTime": "02:30 PM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S7",
+        "startTime": "02:30 PM",
+        "endTime": "03:00 PM",
+        "isAvailable": true,
+        "isExpired": false
+      }
+    ]
+  },
+  {
+    "doctorId": "DOC015",
+    "date": "2026-07-09",
+    "slots": [
+      {
+        "slotId": "S1",
+        "startTime": "09:00 AM",
+        "endTime": "09:30 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S2",
+        "startTime": "09:30 AM",
+        "endTime": "10:00 AM",
+        "isAvailable": false,
+        "isExpired": false
+      },
+      {
+        "slotId": "S3",
+        "startTime": "10:00 AM",
+        "endTime": "10:30 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S4",
+        "startTime": "10:30 AM",
+        "endTime": "11:00 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S5",
+        "startTime": "11:00 AM",
+        "endTime": "11:30 AM",
+        "isAvailable": false,
+        "isExpired": false
+      },
+      {
+        "slotId": "S6",
+        "startTime": "02:00 PM",
+        "endTime": "02:30 PM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S7",
+        "startTime": "02:30 PM",
+        "endTime": "03:00 PM",
+        "isAvailable": true,
+        "isExpired": false
+      }
+    ]
+  },
+  {
+    "doctorId": "DOC015",
+    "date": "2026-07-10",
+    "slots": [
+      {
+        "slotId": "S1",
+        "startTime": "09:00 AM",
+        "endTime": "09:30 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S2",
+        "startTime": "09:30 AM",
+        "endTime": "10:00 AM",
+        "isAvailable": false,
+        "isExpired": false
+      },
+      {
+        "slotId": "S3",
+        "startTime": "10:00 AM",
+        "endTime": "10:30 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S4",
+        "startTime": "10:30 AM",
+        "endTime": "11:00 AM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S5",
+        "startTime": "11:00 AM",
+        "endTime": "11:30 AM",
+        "isAvailable": false,
+        "isExpired": false
+      },
+      {
+        "slotId": "S6",
+        "startTime": "02:00 PM",
+        "endTime": "02:30 PM",
+        "isAvailable": true,
+        "isExpired": false
+      },
+      {
+        "slotId": "S7",
+        "startTime": "02:30 PM",
+        "endTime": "03:00 PM",
+        "isAvailable": true,
+        "isExpired": false
+      }
+    ]
+  }
+]

@@ -1,0 +1,852 @@
+[
+  {
+    "id": 1,
+    "title": "Ashwagandha Capsules",
+    "description": "Supports overall wellness.",
+    "price": 807,
+    "discountPercentage": 25,
+    "rating": 4.6,
+    "stock": 35,
+    "brand": "Kapiva",
+    "category": "capsules",
+    "thumbnail": "https://images.pexels.com/photos/13779110/pexels-photo-13779110.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "images": [
+      "https://images.pexels.com/photos/13779110/pexels-photo-13779110.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+      "https://images.pexels.com/photos/13779110/pexels-photo-13779110.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+      "https://images.pexels.com/photos/13779110/pexels-photo-13779110.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
+    ]
+  },
+  {
+    "id": 2,
+    "title": "Triphala Churna",
+    "description": "Traditional Ayurvedic formulation.",
+    "price": 566,
+    "discountPercentage": 5,
+    "rating": 4.7,
+    "stock": 99,
+    "brand": "Organic India",
+    "category": "churna",
+    "thumbnail": "https://images.pexels.com/photos/13787561/pexels-photo-13787561.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "images": [
+      "https://images.pexels.com/photos/13787561/pexels-photo-13787561.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+      "https://images.pexels.com/photos/13787561/pexels-photo-13787561.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+      "https://images.pexels.com/photos/13787561/pexels-photo-13787561.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
+    ]
+  },
+  {
+    "id": 3,
+    "title": "Giloy Tablets",
+    "description": "Daily herbal supplement.",
+    "price": 363,
+    "discountPercentage": 30,
+    "rating": 4.6,
+    "stock": 113,
+    "brand": "Amrutam",
+    "category": "tablets",
+    "thumbnail": "https://images.pexels.com/photos/13787561/pexels-photo-13787561.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "images": [
+      "https://images.pexels.com/photos/13787561/pexels-photo-13787561.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+      "https://images.pexels.com/photos/13787561/pexels-photo-13787561.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+      "https://images.pexels.com/photos/13787561/pexels-photo-13787561.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
+    ]
+  },
+  {
+    "id": 4,
+    "title": "Tulsi Drops",
+    "description": "Supports immunity.",
+    "price": 640,
+    "discountPercentage": 10,
+    "rating": 4.5,
+    "stock": 12,
+    "brand": "Himalaya",
+    "category": "immunity",
+    "thumbnail": "https://images.pexels.com/photos/31251035/pexels-photo-31251035.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "images": [
+      "https://images.pexels.com/photos/31251035/pexels-photo-31251035.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+      "https://images.pexels.com/photos/31251035/pexels-photo-31251035.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+      "https://images.pexels.com/photos/31251035/pexels-photo-31251035.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
+    ]
+  },
+  {
+    "id": 5,
+    "title": "Amla Juice",
+    "description": "Made from herbal extracts.",
+    "price": 850,
+    "discountPercentage": 30,
+    "rating": 4.1,
+    "stock": 104,
+    "brand": "Baidyanath",
+    "category": "juices",
+    "thumbnail": "https://images.pexels.com/photos/34270746/pexels-photo-34270746.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "images": [
+      "https://images.pexels.com/photos/34270746/pexels-photo-34270746.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+      "https://images.pexels.com/photos/34270746/pexels-photo-34270746.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+      "https://images.pexels.com/photos/34270746/pexels-photo-34270746.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
+    ]
+  },
+  {
+    "id": 6,
+    "title": "Aloe Vera Juice",
+    "description": "Made from herbal extracts.",
+    "price": 386,
+    "discountPercentage": 15,
+    "rating": 4.9,
+    "stock": 117,
+    "brand": "Baidyanath",
+    "category": "juices",
+    "thumbnail": "https://images.pexels.com/photos/34270746/pexels-photo-34270746.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "images": [
+      "https://images.pexels.com/photos/34270746/pexels-photo-34270746.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+      "https://images.pexels.com/photos/34270746/pexels-photo-34270746.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+      "https://images.pexels.com/photos/34270746/pexels-photo-34270746.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
+    ]
+  },
+  {
+    "id": 7,
+    "title": "Brahmi Capsules",
+    "description": "Supports overall wellness.",
+    "price": 290,
+    "discountPercentage": 20,
+    "rating": 4.9,
+    "stock": 119,
+    "brand": "Patanjali",
+    "category": "capsules",
+    "thumbnail": "https://images.pexels.com/photos/13779110/pexels-photo-13779110.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "images": [
+      "https://images.pexels.com/photos/13779110/pexels-photo-13779110.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+      "https://images.pexels.com/photos/13779110/pexels-photo-13779110.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+      "https://images.pexels.com/photos/13779110/pexels-photo-13779110.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
+    ]
+  },
+  {
+    "id": 8,
+    "title": "Neem Tablets",
+    "description": "Daily herbal supplement.",
+    "price": 954,
+    "discountPercentage": 20,
+    "rating": 4.4,
+    "stock": 31,
+    "brand": "Amrutam",
+    "category": "tablets",
+    "thumbnail": "https://images.pexels.com/photos/13787561/pexels-photo-13787561.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "images": [
+      "https://images.pexels.com/photos/13787561/pexels-photo-13787561.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+      "https://images.pexels.com/photos/13787561/pexels-photo-13787561.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+      "https://images.pexels.com/photos/13787561/pexels-photo-13787561.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
+    ]
+  },
+  {
+    "id": 9,
+    "title": "Shatavari Powder",
+    "description": "Natural herbal powder.",
+    "price": 335,
+    "discountPercentage": 20,
+    "rating": 4.3,
+    "stock": 89,
+    "brand": "Organic India",
+    "category": "powders",
+    "thumbnail": "https://images.pexels.com/photos/13787561/pexels-photo-13787561.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "images": [
+      "https://images.pexels.com/photos/13787561/pexels-photo-13787561.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+      "https://images.pexels.com/photos/13787561/pexels-photo-13787561.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+      "https://images.pexels.com/photos/13787561/pexels-photo-13787561.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
+    ]
+  },
+  {
+    "id": 10,
+    "title": "Arjuna Capsules",
+    "description": "Supports heart health.",
+    "price": 722,
+    "discountPercentage": 30,
+    "rating": 4.9,
+    "stock": 69,
+    "brand": "Patanjali",
+    "category": "heart-care",
+    "thumbnail": "https://images.pexels.com/photos/13779110/pexels-photo-13779110.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "images": [
+      "https://images.pexels.com/photos/13779110/pexels-photo-13779110.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+      "https://images.pexels.com/photos/13779110/pexels-photo-13779110.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+      "https://images.pexels.com/photos/13779110/pexels-photo-13779110.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
+    ]
+  },
+  {
+    "id": 11,
+    "title": "Chyawanprash",
+    "description": "Supports immunity.",
+    "price": 569,
+    "discountPercentage": 20,
+    "rating": 4.9,
+    "stock": 79,
+    "brand": "Charak",
+    "category": "immunity",
+    "thumbnail": "https://images.pexels.com/photos/34270746/pexels-photo-34270746.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "images": [
+      "https://images.pexels.com/photos/34270746/pexels-photo-34270746.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+      "https://images.pexels.com/photos/34270746/pexels-photo-34270746.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+      "https://images.pexels.com/photos/34270746/pexels-photo-34270746.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
+    ]
+  },
+  {
+    "id": 12,
+    "title": "Moringa Powder",
+    "description": "Natural herbal powder.",
+    "price": 986,
+    "discountPercentage": 20,
+    "rating": 4.1,
+    "stock": 54,
+    "brand": "Amrutam",
+    "category": "powders",
+    "thumbnail": "https://images.pexels.com/photos/13787561/pexels-photo-13787561.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "images": [
+      "https://images.pexels.com/photos/13787561/pexels-photo-13787561.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+      "https://images.pexels.com/photos/13787561/pexels-photo-13787561.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+      "https://images.pexels.com/photos/13787561/pexels-photo-13787561.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
+    ]
+  },
+  {
+    "id": 13,
+    "title": "Trikatu Churna",
+    "description": "Traditional Ayurvedic formulation.",
+    "price": 893,
+    "discountPercentage": 10,
+    "rating": 4.3,
+    "stock": 19,
+    "brand": "Charak",
+    "category": "churna",
+    "thumbnail": "https://images.pexels.com/photos/13787561/pexels-photo-13787561.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "images": [
+      "https://images.pexels.com/photos/13787561/pexels-photo-13787561.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+      "https://images.pexels.com/photos/13787561/pexels-photo-13787561.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+      "https://images.pexels.com/photos/13787561/pexels-photo-13787561.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
+    ]
+  },
+  {
+    "id": 14,
+    "title": "Liv Care Syrup",
+    "description": "Herbal wellness syrup.",
+    "price": 390,
+    "discountPercentage": 10,
+    "rating": 4.4,
+    "stock": 11,
+    "brand": "Patanjali",
+    "category": "syrups",
+    "thumbnail": "https://images.pexels.com/photos/13787562/pexels-photo-13787562.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "images": [
+      "https://images.pexels.com/photos/13787562/pexels-photo-13787562.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+      "https://images.pexels.com/photos/13787562/pexels-photo-13787562.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+      "https://images.pexels.com/photos/13787562/pexels-photo-13787562.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
+    ]
+  },
+  {
+    "id": 15,
+    "title": "Joint Relief Oil",
+    "description": "External Ayurvedic application.",
+    "price": 699,
+    "discountPercentage": 20,
+    "rating": 4.5,
+    "stock": 89,
+    "brand": "Sri Sri Tattva",
+    "category": "oils",
+    "thumbnail": "https://images.pexels.com/photos/19833253/pexels-photo-19833253.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "images": [
+      "https://images.pexels.com/photos/19833253/pexels-photo-19833253.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+      "https://images.pexels.com/photos/19833253/pexels-photo-19833253.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+      "https://images.pexels.com/photos/19833253/pexels-photo-19833253.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
+    ]
+  },
+  {
+    "id": 16,
+    "title": "Pain Relief Balm",
+    "description": "Daily personal care.",
+    "price": 473,
+    "discountPercentage": 20,
+    "rating": 4.5,
+    "stock": 56,
+    "brand": "Charak",
+    "category": "personal-care",
+    "thumbnail": "https://images.pexels.com/photos/4841224/pexels-photo-4841224.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "images": [
+      "https://images.pexels.com/photos/4841224/pexels-photo-4841224.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+      "https://images.pexels.com/photos/4841224/pexels-photo-4841224.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+      "https://images.pexels.com/photos/4841224/pexels-photo-4841224.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
+    ]
+  },
+  {
+    "id": 17,
+    "title": "Hair Growth Oil",
+    "description": "Supports healthy hair.",
+    "price": 823,
+    "discountPercentage": 15,
+    "rating": 4.8,
+    "stock": 132,
+    "brand": "Charak",
+    "category": "hair-care",
+    "thumbnail": "https://images.pexels.com/photos/19833253/pexels-photo-19833253.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "images": [
+      "https://images.pexels.com/photos/19833253/pexels-photo-19833253.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+      "https://images.pexels.com/photos/19833253/pexels-photo-19833253.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+      "https://images.pexels.com/photos/19833253/pexels-photo-19833253.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
+    ]
+  },
+  {
+    "id": 18,
+    "title": "Anti Dandruff Oil",
+    "description": "Supports healthy hair.",
+    "price": 188,
+    "discountPercentage": 25,
+    "rating": 4.9,
+    "stock": 116,
+    "brand": "Sri Sri Tattva",
+    "category": "hair-care",
+    "thumbnail": "https://images.pexels.com/photos/19833253/pexels-photo-19833253.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "images": [
+      "https://images.pexels.com/photos/19833253/pexels-photo-19833253.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+      "https://images.pexels.com/photos/19833253/pexels-photo-19833253.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+      "https://images.pexels.com/photos/19833253/pexels-photo-19833253.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
+    ]
+  },
+  {
+    "id": 19,
+    "title": "Skin Glow Tablets",
+    "description": "Supports healthy skin.",
+    "price": 573,
+    "discountPercentage": 10,
+    "rating": 4.4,
+    "stock": 70,
+    "brand": "Kapiva",
+    "category": "skin-care",
+    "thumbnail": "https://images.pexels.com/photos/13787561/pexels-photo-13787561.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "images": [
+      "https://images.pexels.com/photos/13787561/pexels-photo-13787561.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+      "https://images.pexels.com/photos/13787561/pexels-photo-13787561.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+      "https://images.pexels.com/photos/13787561/pexels-photo-13787561.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
+    ]
+  },
+  {
+    "id": 20,
+    "title": "Digestive Tonic",
+    "description": "Supports digestion.",
+    "price": 173,
+    "discountPercentage": 10,
+    "rating": 4.2,
+    "stock": 117,
+    "brand": "Amrutam",
+    "category": "digestive-care",
+    "thumbnail": "https://images.pexels.com/photos/13779115/pexels-photo-13779115.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "images": [
+      "https://images.pexels.com/photos/13779115/pexels-photo-13779115.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+      "https://images.pexels.com/photos/13779115/pexels-photo-13779115.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+      "https://images.pexels.com/photos/13779115/pexels-photo-13779115.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
+    ]
+  },
+  {
+    "id": 21,
+    "title": "PCOS Care Capsules",
+    "description": "Women's wellness support.",
+    "price": 805,
+    "discountPercentage": 15,
+    "rating": 4.5,
+    "stock": 146,
+    "brand": "Baidyanath",
+    "category": "womens-health",
+    "thumbnail": "https://images.pexels.com/photos/13779110/pexels-photo-13779110.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "images": [
+      "https://images.pexels.com/photos/13779110/pexels-photo-13779110.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+      "https://images.pexels.com/photos/13779110/pexels-photo-13779110.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+      "https://images.pexels.com/photos/13779110/pexels-photo-13779110.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
+    ]
+  },
+  {
+    "id": 22,
+    "title": "Diabetes Care Tablets",
+    "description": "Supports healthy metabolism.",
+    "price": 760,
+    "discountPercentage": 15,
+    "rating": 5,
+    "stock": 39,
+    "brand": "Charak",
+    "category": "diabetes-care",
+    "thumbnail": "https://images.pexels.com/photos/13787561/pexels-photo-13787561.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "images": [
+      "https://images.pexels.com/photos/13787561/pexels-photo-13787561.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+      "https://images.pexels.com/photos/13787561/pexels-photo-13787561.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+      "https://images.pexels.com/photos/13787561/pexels-photo-13787561.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
+    ]
+  },
+  {
+    "id": 23,
+    "title": "Respi Care Syrup",
+    "description": "Supports respiratory health.",
+    "price": 985,
+    "discountPercentage": 5,
+    "rating": 4.6,
+    "stock": 93,
+    "brand": "Sri Sri Tattva",
+    "category": "respiratory-care",
+    "thumbnail": "https://images.pexels.com/photos/13787562/pexels-photo-13787562.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "images": [
+      "https://images.pexels.com/photos/13787562/pexels-photo-13787562.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+      "https://images.pexels.com/photos/13787562/pexels-photo-13787562.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+      "https://images.pexels.com/photos/13787562/pexels-photo-13787562.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
+    ]
+  },
+  {
+    "id": 24,
+    "title": "Immunity Booster",
+    "description": "Supports immunity.",
+    "price": 609,
+    "discountPercentage": 30,
+    "rating": 4.1,
+    "stock": 69,
+    "brand": "Himalaya",
+    "category": "immunity",
+    "thumbnail": "https://images.pexels.com/photos/13779115/pexels-photo-13779115.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "images": [
+      "https://images.pexels.com/photos/13779115/pexels-photo-13779115.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+      "https://images.pexels.com/photos/13779115/pexels-photo-13779115.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+      "https://images.pexels.com/photos/13779115/pexels-photo-13779115.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
+    ]
+  },
+  {
+    "id": 25,
+    "title": "Turmeric Capsules",
+    "description": "Supports overall wellness.",
+    "price": 796,
+    "discountPercentage": 10,
+    "rating": 4.2,
+    "stock": 105,
+    "brand": "Baidyanath",
+    "category": "capsules",
+    "thumbnail": "https://images.pexels.com/photos/13779110/pexels-photo-13779110.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "images": [
+      "https://images.pexels.com/photos/13779110/pexels-photo-13779110.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+      "https://images.pexels.com/photos/13779110/pexels-photo-13779110.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+      "https://images.pexels.com/photos/13779110/pexels-photo-13779110.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
+    ]
+  },
+  {
+    "id": 26,
+    "title": "Ashwagandha Capsules Plus",
+    "description": "Supports overall wellness.",
+    "price": 621,
+    "discountPercentage": 20,
+    "rating": 5,
+    "stock": 74,
+    "brand": "Himalaya",
+    "category": "capsules",
+    "thumbnail": "https://images.pexels.com/photos/13779110/pexels-photo-13779110.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "images": [
+      "https://images.pexels.com/photos/13779110/pexels-photo-13779110.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+      "https://images.pexels.com/photos/13779110/pexels-photo-13779110.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+      "https://images.pexels.com/photos/13779110/pexels-photo-13779110.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
+    ]
+  },
+  {
+    "id": 27,
+    "title": "Triphala Churna Plus",
+    "description": "Traditional Ayurvedic formulation.",
+    "price": 401,
+    "discountPercentage": 25,
+    "rating": 4.9,
+    "stock": 85,
+    "brand": "Kapiva",
+    "category": "churna",
+    "thumbnail": "https://images.pexels.com/photos/13787561/pexels-photo-13787561.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "images": [
+      "https://images.pexels.com/photos/13787561/pexels-photo-13787561.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+      "https://images.pexels.com/photos/13787561/pexels-photo-13787561.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+      "https://images.pexels.com/photos/13787561/pexels-photo-13787561.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
+    ]
+  },
+  {
+    "id": 28,
+    "title": "Giloy Tablets Plus",
+    "description": "Daily herbal supplement.",
+    "price": 701,
+    "discountPercentage": 10,
+    "rating": 4.7,
+    "stock": 76,
+    "brand": "Dabur",
+    "category": "tablets",
+    "thumbnail": "https://images.pexels.com/photos/13787561/pexels-photo-13787561.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "images": [
+      "https://images.pexels.com/photos/13787561/pexels-photo-13787561.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+      "https://images.pexels.com/photos/13787561/pexels-photo-13787561.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+      "https://images.pexels.com/photos/13787561/pexels-photo-13787561.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
+    ]
+  },
+  {
+    "id": 29,
+    "title": "Tulsi Drops Plus",
+    "description": "Supports immunity.",
+    "price": 854,
+    "discountPercentage": 15,
+    "rating": 4.5,
+    "stock": 97,
+    "brand": "Himalaya",
+    "category": "immunity",
+    "thumbnail": "https://images.pexels.com/photos/31251035/pexels-photo-31251035.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "images": [
+      "https://images.pexels.com/photos/31251035/pexels-photo-31251035.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+      "https://images.pexels.com/photos/31251035/pexels-photo-31251035.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+      "https://images.pexels.com/photos/31251035/pexels-photo-31251035.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
+    ]
+  },
+  {
+    "id": 30,
+    "title": "Amla Juice Plus",
+    "description": "Made from herbal extracts.",
+    "price": 181,
+    "discountPercentage": 20,
+    "rating": 4.8,
+    "stock": 96,
+    "brand": "Dabur",
+    "category": "juices",
+    "thumbnail": "https://images.pexels.com/photos/34270746/pexels-photo-34270746.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "images": [
+      "https://images.pexels.com/photos/34270746/pexels-photo-34270746.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+      "https://images.pexels.com/photos/34270746/pexels-photo-34270746.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+      "https://images.pexels.com/photos/34270746/pexels-photo-34270746.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
+    ]
+  },
+  {
+    "id": 31,
+    "title": "Aloe Vera Juice Plus",
+    "description": "Made from herbal extracts.",
+    "price": 408,
+    "discountPercentage": 15,
+    "rating": 4.9,
+    "stock": 85,
+    "brand": "Amrutam",
+    "category": "juices",
+    "thumbnail": "https://images.pexels.com/photos/34270746/pexels-photo-34270746.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "images": [
+      "https://images.pexels.com/photos/34270746/pexels-photo-34270746.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+      "https://images.pexels.com/photos/34270746/pexels-photo-34270746.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+      "https://images.pexels.com/photos/34270746/pexels-photo-34270746.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
+    ]
+  },
+  {
+    "id": 32,
+    "title": "Brahmi Capsules Plus",
+    "description": "Supports overall wellness.",
+    "price": 255,
+    "discountPercentage": 10,
+    "rating": 4.5,
+    "stock": 94,
+    "brand": "Zandu",
+    "category": "capsules",
+    "thumbnail": "https://images.pexels.com/photos/13779110/pexels-photo-13779110.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "images": [
+      "https://images.pexels.com/photos/13779110/pexels-photo-13779110.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+      "https://images.pexels.com/photos/13779110/pexels-photo-13779110.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+      "https://images.pexels.com/photos/13779110/pexels-photo-13779110.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
+    ]
+  },
+  {
+    "id": 33,
+    "title": "Neem Tablets Plus",
+    "description": "Daily herbal supplement.",
+    "price": 158,
+    "discountPercentage": 20,
+    "rating": 4.9,
+    "stock": 27,
+    "brand": "Himalaya",
+    "category": "tablets",
+    "thumbnail": "https://images.pexels.com/photos/13787561/pexels-photo-13787561.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "images": [
+      "https://images.pexels.com/photos/13787561/pexels-photo-13787561.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+      "https://images.pexels.com/photos/13787561/pexels-photo-13787561.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+      "https://images.pexels.com/photos/13787561/pexels-photo-13787561.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
+    ]
+  },
+  {
+    "id": 34,
+    "title": "Shatavari Powder Plus",
+    "description": "Natural herbal powder.",
+    "price": 826,
+    "discountPercentage": 5,
+    "rating": 4.3,
+    "stock": 54,
+    "brand": "Zandu",
+    "category": "powders",
+    "thumbnail": "https://images.pexels.com/photos/13787561/pexels-photo-13787561.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "images": [
+      "https://images.pexels.com/photos/13787561/pexels-photo-13787561.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+      "https://images.pexels.com/photos/13787561/pexels-photo-13787561.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+      "https://images.pexels.com/photos/13787561/pexels-photo-13787561.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
+    ]
+  },
+  {
+    "id": 35,
+    "title": "Arjuna Capsules Plus",
+    "description": "Supports heart health.",
+    "price": 723,
+    "discountPercentage": 30,
+    "rating": 4.5,
+    "stock": 76,
+    "brand": "Amrutam",
+    "category": "heart-care",
+    "thumbnail": "https://images.pexels.com/photos/13779110/pexels-photo-13779110.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "images": [
+      "https://images.pexels.com/photos/13779110/pexels-photo-13779110.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+      "https://images.pexels.com/photos/13779110/pexels-photo-13779110.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+      "https://images.pexels.com/photos/13779110/pexels-photo-13779110.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
+    ]
+  },
+  {
+    "id": 36,
+    "title": "Chyawanprash Plus",
+    "description": "Supports immunity.",
+    "price": 503,
+    "discountPercentage": 5,
+    "rating": 4.2,
+    "stock": 34,
+    "brand": "Himalaya",
+    "category": "immunity",
+    "thumbnail": "https://images.pexels.com/photos/34270746/pexels-photo-34270746.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "images": [
+      "https://images.pexels.com/photos/34270746/pexels-photo-34270746.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+      "https://images.pexels.com/photos/34270746/pexels-photo-34270746.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+      "https://images.pexels.com/photos/34270746/pexels-photo-34270746.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
+    ]
+  },
+  {
+    "id": 37,
+    "title": "Moringa Powder Plus",
+    "description": "Natural herbal powder.",
+    "price": 854,
+    "discountPercentage": 30,
+    "rating": 4.6,
+    "stock": 117,
+    "brand": "Himalaya",
+    "category": "powders",
+    "thumbnail": "https://images.pexels.com/photos/13787561/pexels-photo-13787561.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "images": [
+      "https://images.pexels.com/photos/13787561/pexels-photo-13787561.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+      "https://images.pexels.com/photos/13787561/pexels-photo-13787561.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+      "https://images.pexels.com/photos/13787561/pexels-photo-13787561.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
+    ]
+  },
+  {
+    "id": 38,
+    "title": "Trikatu Churna Plus",
+    "description": "Traditional Ayurvedic formulation.",
+    "price": 634,
+    "discountPercentage": 10,
+    "rating": 4.6,
+    "stock": 132,
+    "brand": "Dabur",
+    "category": "churna",
+    "thumbnail": "https://images.pexels.com/photos/13787561/pexels-photo-13787561.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "images": [
+      "https://images.pexels.com/photos/13787561/pexels-photo-13787561.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+      "https://images.pexels.com/photos/13787561/pexels-photo-13787561.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+      "https://images.pexels.com/photos/13787561/pexels-photo-13787561.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
+    ]
+  },
+  {
+    "id": 39,
+    "title": "Liv Care Syrup Plus",
+    "description": "Herbal wellness syrup.",
+    "price": 614,
+    "discountPercentage": 25,
+    "rating": 4.6,
+    "stock": 48,
+    "brand": "Dabur",
+    "category": "syrups",
+    "thumbnail": "https://images.pexels.com/photos/13787562/pexels-photo-13787562.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "images": [
+      "https://images.pexels.com/photos/13787562/pexels-photo-13787562.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+      "https://images.pexels.com/photos/13787562/pexels-photo-13787562.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+      "https://images.pexels.com/photos/13787562/pexels-photo-13787562.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
+    ]
+  },
+  {
+    "id": 40,
+    "title": "Joint Relief Oil Plus",
+    "description": "External Ayurvedic application.",
+    "price": 953,
+    "discountPercentage": 5,
+    "rating": 4.7,
+    "stock": 100,
+    "brand": "Amrutam",
+    "category": "oils",
+    "thumbnail": "https://images.pexels.com/photos/19833253/pexels-photo-19833253.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "images": [
+      "https://images.pexels.com/photos/19833253/pexels-photo-19833253.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+      "https://images.pexels.com/photos/19833253/pexels-photo-19833253.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+      "https://images.pexels.com/photos/19833253/pexels-photo-19833253.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
+    ]
+  },
+  {
+    "id": 41,
+    "title": "Pain Relief Balm Plus",
+    "description": "Daily personal care.",
+    "price": 389,
+    "discountPercentage": 25,
+    "rating": 4.7,
+    "stock": 99,
+    "brand": "Dabur",
+    "category": "personal-care",
+    "thumbnail": "https://images.pexels.com/photos/4841224/pexels-photo-4841224.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "images": [
+      "https://images.pexels.com/photos/4841224/pexels-photo-4841224.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+      "https://images.pexels.com/photos/4841224/pexels-photo-4841224.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+      "https://images.pexels.com/photos/4841224/pexels-photo-4841224.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
+    ]
+  },
+  {
+    "id": 42,
+    "title": "Hair Growth Oil Plus",
+    "description": "Supports healthy hair.",
+    "price": 864,
+    "discountPercentage": 10,
+    "rating": 4.9,
+    "stock": 138,
+    "brand": "Sri Sri Tattva",
+    "category": "hair-care",
+    "thumbnail": "https://images.pexels.com/photos/19833253/pexels-photo-19833253.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "images": [
+      "https://images.pexels.com/photos/19833253/pexels-photo-19833253.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+      "https://images.pexels.com/photos/19833253/pexels-photo-19833253.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+      "https://images.pexels.com/photos/19833253/pexels-photo-19833253.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
+    ]
+  },
+  {
+    "id": 43,
+    "title": "Anti Dandruff Oil Plus",
+    "description": "Supports healthy hair.",
+    "price": 816,
+    "discountPercentage": 30,
+    "rating": 4.9,
+    "stock": 89,
+    "brand": "Charak",
+    "category": "hair-care",
+    "thumbnail": "https://images.pexels.com/photos/19833253/pexels-photo-19833253.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "images": [
+      "https://images.pexels.com/photos/19833253/pexels-photo-19833253.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+      "https://images.pexels.com/photos/19833253/pexels-photo-19833253.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+      "https://images.pexels.com/photos/19833253/pexels-photo-19833253.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
+    ]
+  },
+  {
+    "id": 44,
+    "title": "Skin Glow Tablets Plus",
+    "description": "Supports healthy skin.",
+    "price": 584,
+    "discountPercentage": 5,
+    "rating": 4.7,
+    "stock": 94,
+    "brand": "Charak",
+    "category": "skin-care",
+    "thumbnail": "https://images.pexels.com/photos/13787561/pexels-photo-13787561.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "images": [
+      "https://images.pexels.com/photos/13787561/pexels-photo-13787561.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+      "https://images.pexels.com/photos/13787561/pexels-photo-13787561.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+      "https://images.pexels.com/photos/13787561/pexels-photo-13787561.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
+    ]
+  },
+  {
+    "id": 45,
+    "title": "Digestive Tonic Plus",
+    "description": "Supports digestion.",
+    "price": 551,
+    "discountPercentage": 30,
+    "rating": 4.4,
+    "stock": 123,
+    "brand": "Kapiva",
+    "category": "digestive-care",
+    "thumbnail": "https://images.pexels.com/photos/13779115/pexels-photo-13779115.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "images": [
+      "https://images.pexels.com/photos/13779115/pexels-photo-13779115.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+      "https://images.pexels.com/photos/13779115/pexels-photo-13779115.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+      "https://images.pexels.com/photos/13779115/pexels-photo-13779115.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
+    ]
+  },
+  {
+    "id": 46,
+    "title": "PCOS Care Capsules Plus",
+    "description": "Women's wellness support.",
+    "price": 149,
+    "discountPercentage": 5,
+    "rating": 4.9,
+    "stock": 37,
+    "brand": "Dabur",
+    "category": "womens-health",
+    "thumbnail": "https://images.pexels.com/photos/13779110/pexels-photo-13779110.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "images": [
+      "https://images.pexels.com/photos/13779110/pexels-photo-13779110.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+      "https://images.pexels.com/photos/13779110/pexels-photo-13779110.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+      "https://images.pexels.com/photos/13779110/pexels-photo-13779110.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
+    ]
+  },
+  {
+    "id": 47,
+    "title": "Diabetes Care Tablets Plus",
+    "description": "Supports healthy metabolism.",
+    "price": 917,
+    "discountPercentage": 10,
+    "rating": 4.4,
+    "stock": 10,
+    "brand": "Sri Sri Tattva",
+    "category": "diabetes-care",
+    "thumbnail": "https://images.pexels.com/photos/13787561/pexels-photo-13787561.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "images": [
+      "https://images.pexels.com/photos/13787561/pexels-photo-13787561.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+      "https://images.pexels.com/photos/13787561/pexels-photo-13787561.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+      "https://images.pexels.com/photos/13787561/pexels-photo-13787561.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
+    ]
+  },
+  {
+    "id": 48,
+    "title": "Respi Care Syrup Plus",
+    "description": "Supports respiratory health.",
+    "price": 454,
+    "discountPercentage": 25,
+    "rating": 5,
+    "stock": 50,
+    "brand": "Zandu",
+    "category": "respiratory-care",
+    "thumbnail": "https://images.pexels.com/photos/13787562/pexels-photo-13787562.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "images": [
+      "https://images.pexels.com/photos/13787562/pexels-photo-13787562.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+      "https://images.pexels.com/photos/13787562/pexels-photo-13787562.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+      "https://images.pexels.com/photos/13787562/pexels-photo-13787562.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
+    ]
+  },
+  {
+    "id": 49,
+    "title": "Immunity Booster Plus",
+    "description": "Supports immunity.",
+    "price": 619,
+    "discountPercentage": 10,
+    "rating": 4.1,
+    "stock": 60,
+    "brand": "Charak",
+    "category": "immunity",
+    "thumbnail": "https://images.pexels.com/photos/13779115/pexels-photo-13779115.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "images": [
+      "https://images.pexels.com/photos/13779115/pexels-photo-13779115.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+      "https://images.pexels.com/photos/13779115/pexels-photo-13779115.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+      "https://images.pexels.com/photos/13779115/pexels-photo-13779115.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
+    ]
+  },
+  {
+    "id": 50,
+    "title": "Turmeric Capsules Plus",
+    "description": "Supports overall wellness.",
+    "price": 472,
+    "discountPercentage": 20,
+    "rating": 4.7,
+    "stock": 86,
+    "brand": "Kapiva",
+    "category": "capsules",
+    "thumbnail": "https://images.pexels.com/photos/13779110/pexels-photo-13779110.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "images": [
+      "https://images.pexels.com/photos/13779110/pexels-photo-13779110.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+      "https://images.pexels.com/photos/13779110/pexels-photo-13779110.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+      "https://images.pexels.com/photos/13779110/pexels-photo-13779110.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
+    ]
+  }
+]
