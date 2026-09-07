@@ -1,0 +1,610 @@
+================================================================================
+AMRUTAMAPP NAVIGATION SPECIFICATION
+Complete Reverse-Engineered Navigation Architecture & Reusable Blueprint
+================================================================================
+
+1. OBJECTIVE
+--------------------------------------------------------------------------------
+The objective of this specification is to provide a complete, 100% accurate,
+implementation-ready reverse engineering of the navigation system used in
+AmrutamApp (Project A). This document enables another developer or coding agent
+to reproduce the identical navigation architecture, smooth 60/120 FPS transitions,
+bottom tab switching feel, state preservation, stack navigation, back-handling,
+and flicker-free visual continuity in a target React Native application (Project B).
+
+CRITICAL RULE:
+Source Facts (exact implementation discovered in AmrutamApp code) and Implementation
+Recommendations (reproducible guidelines for Project B) are strictly demarcated.
+
+
+2. SOURCE ARCHITECTURE
+--------------------------------------------------------------------------------
+AmrutamApp uses a modular, layered React Navigation v7 architecture with native
+platform optimization.
+
+[SOURCE FACTS]:
+- Core Navigation Library: @react-navigation/native (v7.3.6)
+- Stack Navigator: @react-navigation/native-stack (v7.17.8)
+- Bottom Tab Navigator: @react-navigation/bottom-tabs (v7.18.6)
+- Screen Backend: react-native-screens (v4.25.2) — native UIViewController on iOS,
+  Fragment / ViewGroup on Android.
+- Gesture System: react-native-gesture-handler (v3.0.2)
+- Inset & Layout System: react-native-safe-area-context (v5.8.0)
+- Animation Engines:
+  * react-native-reanimated (v4.5.1)
+  * React Native Core Animated (used for Splash fade)
+  * Native OS UI-thread animations via native-stack
+- State & Storage:
+  * Zustand (v5.0.14) with MMKV (react-native-mmkv v4.3.2) for persistent auth state
+  * TanStack React Query (v5.101.2) for decoupled cache preservation across screens
+- App Entry & Root Provider Hierarchy (from app/AppProviders.tsx & app/App.tsx):
+  <GestureHandlerRootView style={{ flex: 1 }}>
+    <SafeAreaProvider>
+      <ThemeProvider>
+        <QueryClientProvider client={queryClient}>
+          <NavigationContainer>
+            <RootNavigator />
+          </NavigationContainer>
+        </QueryClientProvider>
+      </ThemeProvider>
+    </SafeAreaProvider>
+  </GestureHandlerRootView>
+
+
+3. NAVIGATION TREE
+--------------------------------------------------------------------------------
+NavigationContainer
+│
+└── RootNavigator (Native Stack, initialRouteName="Splash", headerShown=false)
+    │
+    ├── Splash (SplashScreen) [Unauthenticated/Boot Route]
+    │
+    ├── Auth (AuthNavigator - Native Stack, headerShown=false)
+    │   ├── SignIn (SignInScreen)
+    │   └── SignUp (SignUpScreen)
+    │
+    └── Main (MainTabNavigator - Bottom Tab Navigator, headerShown=false)
+        │
+        ├── HomeTab (HomeStack - Native Stack, headerShown=false, title="Home")
+        │   └── HomeDashboard (HomeDashboardScreen)
+        │
+        ├── ConsultationTab (ConsultationStack - Native Stack, headerShown=true, title="Consult")
+        │   ├── DoctorList (DoctorListScreen, title="Consultation")
+        │   ├── DoctorDetails (DoctorDetailsScreen, title="Doctor Details")
+        │   ├── AvailableSlots (AvailableSlotsScreen, title="Available Slots")
+        │   ├── BookingConfirmation (BookingConfirmationScreen, title="Confirm Booking")
+        │   ├── BookingSuccess (BookingSuccessScreen, title="Booking Confirmed", headerBackVisible=false)
+        │   ├── BookingDetails (BookingDetailsScreen, title="Booking Details")
+        │   ├── MyAppointments (MyAppointmentsScreen, title="My Appointments")
+        │   └── VideoConsultation (VideoConsultationScreen, headerShown=false)
+        │
+        ├── ShopTab (ShopStack - Native Stack, headerShown=true, title="Shop")
+        │   ├── ProductList (ProductListScreen, title="Shop")
+        │   ├── ProductDetails (ProductDetailsScreen, title="Product Details")
+        │   ├── Cart (CartScreen, title="Your Cart")
+        │   ├── Checkout (CheckoutScreen, title="Secure Checkout")
+        │   └── ThankYou (ThankYouScreen, headerShown=false)
+        │
+        ├── HealthRecordsTab (HealthRecordsStack - Native Stack, headerShown=true, headerTitleAlign="center", title="Records")
+        │   └── RecordsList (HealthRecordsListScreen, title="Health Records")
+        │
+        └── ProfileTab (ProfileStack - Native Stack, headerShown=false, title="Profile")
+            ├── Profile (ProfileScreen)
+            ├── MyOrders (MyOrdersScreen)
+            ├── MedicalProfile (MedicalProfileScreen)
+            ├── SavedVaidyas (SavedVaidyasScreen)
+            ├── PaymentMethods (PaymentMethodsScreen)
+            ├── PrivacySecurity (PrivacySecurityScreen)
+            ├── HelpCenter (HelpCenterScreen)
+            └── AboutAmrutam (AboutAmrutamScreen)
+
+
+4. NAVIGATOR CONFIGURATION
+--------------------------------------------------------------------------------
+
+4.1 Root Navigator (navigation/RootNavigator.tsx):
+- Type: createNativeStackNavigator<RootStackParamList>()
+- initialRouteName: "Splash"
+- screenOptions: { headerShown: false }
+- Screen List:
+  * "Splash" -> SplashScreen
+  * "Auth"   -> AuthNavigator
+  * "Main"   -> MainTabNavigator
+
+4.2 Auth Navigator (navigation/AuthNavigator.tsx):
+- Type: createNativeStackNavigator()
+- screenOptions: { headerShown: false }
+- Screen List:
+  * "SignIn" -> SignInScreen (initial screen)
+  * "SignUp" -> SignUpScreen
+
+4.3 Main Tab Navigator (navigation/MainTabNavigator.tsx):
+- Type: createBottomTabNavigator()
+- screenOptions: ({ route }) => ({
+    headerShown: false,
+    tabBarIcon: ({ color, size }) => renderLucideIcon(route.name, color, size)
+  })
+- Tabs:
+  * "HomeTab"          | component: HomeStack          | options: { title: 'Home' }      | Icon: Lucide <Home />
+  * "ConsultationTab"  | component: ConsultationStack  | options: { title: 'Consult' }   | Icon: Lucide <Stethoscope />
+  * "ShopTab"          | component: ShopStack          | options: { title: 'Shop' }      | Icon: Lucide <ShoppingBag />
+  * "HealthRecordsTab" | component: HealthRecordsStack | options: { title: 'Records' }   | Icon: Lucide <ClipboardList />
+  * "ProfileTab"       | component: ProfileStack       | options: { title: 'Profile' }   | Icon: Lucide <User />
+
+4.4 Home Stack (navigation/stacks/HomeStack.tsx):
+- Type: createNativeStackNavigator()
+- screenOptions: { headerShown: false }
+- Screens:
+  * "HomeDashboard" -> HomeDashboardScreen
+
+4.5 Consultation Stack (navigation/stacks/ConsultationStack.tsx):
+- Type: createNativeStackNavigator<ConsultationStackParamList>()
+- screenOptions: { headerShown: true }
+- Screens & Options:
+  * "DoctorList"          -> DoctorListScreen          | { title: 'Consultation' }
+  * "DoctorDetails"       -> DoctorDetailsScreen       | { title: 'Doctor Details' }
+  * "AvailableSlots"      -> AvailableSlotsScreen      | { title: 'Available Slots' }
+  * "BookingConfirmation" -> BookingConfirmationScreen | { title: 'Confirm Booking' }
+  * "BookingSuccess"      -> BookingSuccessScreen      | { title: 'Booking Confirmed', headerBackVisible: false }
+  * "BookingDetails"      -> BookingDetailsScreen      | { title: 'Booking Details' }
+  * "MyAppointments"      -> MyAppointmentsScreen      | { title: 'My Appointments' }
+  * "VideoConsultation"   -> VideoConsultationScreen   | { headerShown: false }
+
+4.6 Shop Stack (navigation/stacks/ShopStack.tsx):
+- Type: createNativeStackNavigator<ShopStackParamList>()
+- screenOptions: { headerShown: true }
+- Screens & Options:
+  * "ProductList"    -> ProductListScreen    | { title: 'Shop' }
+  * "ProductDetails" -> ProductDetailsScreen | { title: 'Product Details' }
+  * "Cart"           -> CartScreen           | { title: 'Your Cart' }
+  * "Checkout"       -> CheckoutScreen       | { title: 'Secure Checkout' }
+  * "ThankYou"       -> ThankYouScreen       | { headerShown: false }
+
+4.7 Health Records Stack (navigation/stacks/HealthRecordsStack.tsx):
+- Type: createNativeStackNavigator<HealthRecordsStackParamList>()
+- screenOptions: { headerShown: true, headerTitleAlign: 'center' }
+- Screens & Options:
+  * "RecordsList" -> HealthRecordsListScreen | { title: 'Health Records' }
+
+4.8 Profile Stack (navigation/stacks/ProfileStack.tsx):
+- Type: createNativeStackNavigator()
+- screenOptions: { headerShown: false }
+- Screens & Options:
+  * "Profile"         -> ProfileScreen
+  * "MyOrders"        -> MyOrdersScreen
+  * "MedicalProfile"  -> MedicalProfileScreen
+  * "SavedVaidyas"    -> SavedVaidyasScreen
+  * "PaymentMethods"  -> PaymentMethodsScreen
+  * "PrivacySecurity" -> PrivacySecurityScreen
+  * "HelpCenter"      -> HelpCenterScreen
+  * "AboutAmrutam"    -> AboutAmrutamScreen
+
+
+5. SCREEN TRANSITIONS
+--------------------------------------------------------------------------------
+
+Detailed Transition Table:
+
+| FROM | TO | TYPE | DIRECTION | DURATION | EASING | GESTURE | THREAD | NOTES |
+|---|---|---|---|---|---|---|---|---|
+| Native OS Boot | Splash | Native launch | N/A | Instant / Native | OS Native | None | Native | Activity/ViewController launches window |
+| Splash | Auth (SignIn) | NativeStack Replace | Crossfade / Instant swap | OS Native Default | OS Native | None | UI Thread | replace('Auth') removes Splash from stack |
+| Splash | Main (HomeTab) | NativeStack Replace | Crossfade / Instant swap | OS Native Default | OS Native | None | UI Thread | replace('Main') removes Splash from stack |
+| SignIn | SignUp | Native Push | Right-to-Left (iOS) / Elevation-slide (Android) | OS Native (~350ms iOS, ~300ms Android) | OS Spring / Decel | iOS Swipe Back, Android Back | UI Thread | Full native navigation stack transition |
+| SignUp | SignIn | Native Pop | Left-to-Right (iOS) / Reverse slide (Android) | OS Native | OS Spring / Decel | iOS Swipe Back, Android Back | UI Thread | Native pop back |
+| SignIn | Main | NativeStack Reset | Instant / Root swap | OS Native | Immediate | None | UI Thread | navigation.reset({ index: 0, routes: [{ name: 'Main' }] }) flushes auth stack |
+| Tab A | Tab B | Tab switch | Instant screen swap | 0ms (Instant) | None | None | UI Thread | Tab screens stay mounted; instantaneous swap |
+| HomeDashboard | ProfileTab | Tab Switch | Instant tab switch | 0ms | None | None | UI Thread | Cross-tab navigation via navigation.navigate('ProfileTab') |
+| HomeDashboard | VideoConsultation | Cross-Tab Stack Push | Native Push (Full Screen) | OS Native | OS Spring / Decel | iOS Swipe Back, Android Back | UI Thread | navigation.navigate('ConsultationTab', { screen: 'VideoConsultation', params: {...} }) |
+| HomeDashboard | ProductDetails | Cross-Tab Stack Push | Native Push | OS Native | OS Spring / Decel | iOS Swipe Back, Android Back | UI Thread | navigation.navigate('ShopTab', { screen: 'ProductDetails', params: {...} }) |
+| DoctorList | DoctorDetails | Native Stack Push | Right-to-Left (iOS) / Slide-up-fade (Android) | OS Native | OS Curve | iOS Edge Swipe, Android Back | UI Thread | Native header title animates smoothly |
+| DoctorDetails | AvailableSlots | Native Stack Push | Right-to-Left (iOS) / Slide-up-fade (Android) | OS Native | OS Curve | iOS Edge Swipe, Android Back | UI Thread | Native Stack hierarchy |
+| AvailableSlots | BookingConfirmation | Native Stack Push | Right-to-Left (iOS) / Slide-up-fade (Android) | OS Native | OS Curve | iOS Edge Swipe, Android Back | UI Thread | Standard push |
+| BookingConfirmation | BookingSuccess | Native Stack Push | Right-to-Left (iOS) / Slide-up-fade (Android) | OS Native | OS Curve | None (headerBackVisible: false) | UI Thread | User cannot swipe back to confirmation |
+| BookingSuccess | HomeTab | Cross-Tab Reset/Navigate | Instant Tab Switch to Home | 0ms | Immediate | None | UI Thread | navigation.navigate('HomeTab') |
+| ProductList | ProductDetails | Native Stack Push | Right-to-Left (iOS) / Slide-up-fade (Android) | OS Native | OS Curve | iOS Edge Swipe, Android Back | UI Thread | Header auto-hidden on ProductDetails (custom back arrow) |
+| ProductDetails | Cart | Native Stack Push | Right-to-Left (iOS) / Slide-up-fade (Android) | OS Native | OS Curve | iOS Edge Swipe, Android Back | UI Thread | Standard push |
+| Cart | Checkout | Native Stack Push | Right-to-Left (iOS) / Slide-up-fade (Android) | OS Native | OS Curve | iOS Edge Swipe, Android Back | UI Thread | Standard push |
+| Checkout | ThankYou | Native Stack Replace | Forward Swap | OS Native | Immediate | None | UI Thread | navigation.replace('ThankYou') removes checkout form from backstack |
+| ThankYou | ProductList | Native Stack Pop/Navigate | Left-to-Right | OS Native | OS Curve | None | UI Thread | Returns to catalog root |
+| Profile | MyOrders / Subscreens | Native Stack Push | Right-to-Left (iOS) / Slide-up-fade (Android) | OS Native | OS Curve | iOS Edge Swipe, Android Back | UI Thread | Profile stack has headerShown: false; custom back buttons used |
+| Profile | Auth (Logout) | NativeStack Reset | Root swap | OS Native | Immediate | None | UI Thread | useAuthStore.logout() + navigation.reset({ index: 0, routes: [{ name: 'Auth' }] }) |
+
+Exact Duration & Easing Note:
+"Not determinable from JavaScript source because @react-navigation/native-stack delegates 100% of transition timing, curves, and interpolations directly to native platform C++/UIKit and Android FragmentManager animations."
+
+
+6. BOTTOM TAB NAVIGATION
+--------------------------------------------------------------------------------
+[SOURCE FACTS]:
+- Library: @react-navigation/bottom-tabs (v7.18.6)
+- Tab Navigator Type: BottomTabNavigator
+- Tab Order:
+  1. HomeTab (HomeStack) -> Icon: <Home />
+  2. ConsultationTab (ConsultationStack) -> Icon: <Stethoscope />
+  3. ShopTab (ShopStack) -> Icon: <ShoppingBag />
+  4. HealthRecordsTab (HealthRecordsStack) -> Icon: <ClipboardList />
+  5. ProfileTab (ProfileStack) -> Icon: <User />
+- Screen Options:
+  * headerShown: false (each tab manages its own header via nested stack or custom header)
+  * Dynamic tabBarIcon renderer: inspects route.name and returns corresponding Lucide icon with dynamic color and size.
+- Tab State Behavior:
+  * Standard React Navigation Bottom Tab behavior: `lazy: true` (tabs mount when first tapped).
+  * `unmountOnBlur: false` (default): Tabs REMAIN MOUNTED in memory after switching.
+  * Scroll positions in ScrollView / FlashList / FlatList are fully preserved when toggling tabs.
+  * Local component state (e.g. search query, active filters) is preserved across tab switching.
+  * Query caches via TanStack Query remain active; screens do not needlessly refetch or flicker.
+- Safe Area Handling: Managed automatically by BottomTabNavigator combined with SafeAreaProvider.
+
+
+7. BACK NAVIGATION
+--------------------------------------------------------------------------------
+[SOURCE FACTS]:
+- Android Hardware Back Button: Handled natively by react-native-screens and NativeStackNavigator.
+  * When in a nested stack (e.g. DoctorDetails, Cart, MyOrders), pressing Android Hardware Back automatically pops the top screen of that stack.
+  * When at the root screen of a Tab (e.g. HomeDashboard, DoctorList), hardware back triggers default React Navigation back behavior (or exits app if at initial tab).
+- iOS Swipe-Back Gesture:
+  * Full interactive interactive pop gesture supported natively by UINavigationController via react-native-screens.
+  * On screens where headerBackVisible is false (e.g. BookingSuccessScreen), native back gestures are appropriately blocked.
+- Custom Back Buttons:
+  * Implemented via `navigation.goBack()` in custom headers (e.g., ProductDetailsScreen line 55, VideoConsultationScreen line 35).
+  * Safe fallback in VideoConsultationScreen: `if (navigation.canGoBack()) navigation.goBack(); else navigation.navigate('HomeTab');`
+- Stack Replacement & Stack Resets:
+  * Post-Checkout: `navigation.replace('ThankYou', { orderId })` prevents going back into checkout form.
+  * Post-Auth: `navigation.reset({ index: 0, routes: [{ name: 'Main' }] })` prevents going back into Login/SignUp.
+  * Post-Logout: `navigation.reset({ index: 0, routes: [{ name: 'Auth' }] })` prevents going back into protected profile/dashboard.
+
+
+8. GESTURES
+--------------------------------------------------------------------------------
+[SOURCE FACTS]:
+- Gesture Provider: `GestureHandlerRootView` wrapping the entire application root (`app/AppProviders.tsx`).
+- iOS Native Edge Swipe: Handled natively by iOS UIKit interactive gesture recognizer via `react-native-screens`.
+- Horizontal Image Carousel Gesture: ProductDetailsScreen utilizes native horizontal paging ScrollView with `scrollEventThrottle={16}` for pagination calculation.
+- Modal & BottomSheet Gestures:
+  * BottomSheet (`shared/components/BottomSheet.tsx`) uses `TouchableWithoutFeedback` backdrop tap-to-dismiss and native `animationType="slide"`.
+  * Modal (`shared/components/Modal.tsx`) uses backdrop tap-to-dismiss with `animationType="fade"`.
+
+
+9. MODALS & BOTTOM SHEETS
+--------------------------------------------------------------------------------
+[SOURCE FACTS]:
+AmrutamApp uses two dedicated reusable presentation overlays in `shared/components/`:
+
+9.1 BottomSheet (`shared/components/BottomSheet.tsx`):
+- Presentation Mode: React Native native `<Modal>` with `transparent={true}` and `animationType="slide"`.
+- Direction: Slides up from bottom.
+- Backdrop: `rgba(0,0,0,0.5)` overlay.
+- Dismissal:
+  * Tap outside (backdrop) calls `onClose()`.
+  * Inner content tap event propagation stopped via `e.stopPropagation()`.
+  * Android Back Button handled via `onRequestClose={dismissible ? onClose : undefined}`.
+- Layout: Safe area bottom inset handled via `<SafeAreaView edges={['bottom']}>`.
+- Visual Drag Handle: Centered rounded pill (width: 40, height: 4, borderRadius: 2).
+- Keyboard: Managed via `<KeyboardAvoidingView behavior={Platform.OS === 'ios' ? 'padding' : undefined}>`.
+
+9.2 Dialog Modal (`shared/components/Modal.tsx`):
+- Presentation Mode: React Native native `<Modal>` with `transparent={true}` and `animationType="fade"`.
+- Direction: Centered popup with smooth alpha fade.
+- Backdrop: `rgba(0,0,0,0.5)` overlay.
+- Dismissal: Backdrop touch or Android Back calls `onRequestClose`.
+- Structure: Header (with title & divider) + Scrollable Body + Footer Actions.
+
+
+10. AUTHENTICATION NAVIGATION
+--------------------------------------------------------------------------------
+[SOURCE FACTS]:
+- State Store: `store/authStore.ts` using Zustand + MMKV storage (`auth-storage`).
+- State Interface: `{ isLoggedIn: boolean, token: string | null, login: (t) => void, logout: () => void }`.
+- Splash Evaluation (`modules/splash/presentation/screens/SplashScreen.tsx`):
+  * On app launch, SplashScreen reads `const isLoggedIn = useAuthStore.getState().isLoggedIn`.
+  * If `isLoggedIn === true` -> `navigation.replace('Main')`.
+  * If `isLoggedIn === false` -> `navigation.replace('Auth')`.
+- Login Execution (`modules/auth/presentation/screens/SignInScreen.tsx`):
+  * Calls `login('mock-jwt-token-123')`.
+  * Executes `navigation.reset({ index: 0, routes: [{ name: 'Main' }] })`.
+- Logout Execution (`modules/profile/presentation/screens/ProfileScreen.tsx`):
+  * Calls `useAuthStore.getState().logout()`.
+  * Executes `navigation.reset({ index: 0, routes: [{ name: 'Auth' }] })`.
+- Security & UX Guarantee: Because `navigation.reset` wipes the backstack, users cannot press Android back to return to the login screen after logging in, nor to the profile after logging out.
+
+
+11. SPLASH SCREEN & STARTUP
+--------------------------------------------------------------------------------
+[SOURCE FACTS]:
+- Screen Location: `modules/splash/presentation/screens/SplashScreen.tsx`
+- Timing & Animation Sequence:
+  1. `Animated.Value(0)` instantiated for `fadeAnim`.
+  2. `Animated.timing(fadeAnim, { toValue: 1, duration: 1500, useNativeDriver: true }).start(...)` runs for 1.5 seconds on UI thread.
+  3. A 1000ms delay timer (`setTimeout`) holds the branded screen to ensure sync and warm caches.
+  4. Total splash display time: ~2.5 seconds.
+  5. Auth state is read synchronously from MMKV storage (zero async disk lag).
+  6. `navigation.replace('Main')` or `navigation.replace('Auth')` replaces the Splash route.
+- Zero Flash Startup:
+  * Full-bleed ImageBackground (`styles.backgroundImage`) with Dark Green overlay `rgba(26, 77, 46, 0.85)`.
+  * `useNativeDriver: true` prevents any JS bridge animation frame drops.
+  * Stack replacement ensures SplashScreen is completely unmounted once Main/Auth is rendered.
+
+
+12. SCREEN MOUNTING & STATE PRESERVATION
+--------------------------------------------------------------------------------
+[SOURCE FACTS]:
+- Mounting Lifecycle:
+  * Navigators use `react-native-screens` native view recycling and native view tree attachment.
+  * Main Bottom Tabs: Each tab stack is lazily mounted when first visited.
+  * Once mounted, tab stacks stay mounted in the background when the user switches to other tabs.
+  * React Query Cache: Data fetched on Home, DoctorList, ProductDetails, etc. is stored in memory via `QueryClient`. Returning to a tab or screen displays existing cached data instantaneously without blank loading spinners.
+  * Shopping Cart State: Managed by Zustand (`modules/shop/application/store/cartStore.ts`). Adding a product on ProductDetails updates global cart store, which immediately updates CartScreen without requiring screen remount.
+
+
+13. FLASH & FLICKER PREVENTION
+--------------------------------------------------------------------------------
+[SOURCE FACTS & MECHANISMS IN AMRUTAMAPP]:
+1. Root Provider Alignment:
+   * `AppProviders.tsx` wraps `NavigationContainer` with `<ThemeProvider>` and `<SafeAreaProvider>`.
+   * Standard theme colors (`background: '#effdf0'`) are applied consistently across all screens and SafeAreaViews.
+2. Native Stack Rendering:
+   * `@react-navigation/native-stack` delegates view hierarchy changes to iOS `UINavigationController` and Android `FragmentContainerView`. This eliminates white flashes caused by JS-thread layout passes.
+3. Decoupled Asynchronous State:
+   * Screens do not conditionally unmount their entire UI container while loading; they show centered loaders (`<Loader fullScreen />`) over the matched theme background color (`colors.background`), preventing white/black window background flashes.
+4. Synchronous MMKV Auth State:
+   * Auth state is stored in `react-native-mmkv` which reads synchronously on JS engine initialization, avoiding an asynchronous "unauthenticated -> authenticated" flash.
+
+
+14. PERFORMANCE TECHNIQUES
+--------------------------------------------------------------------------------
+[SOURCE FACTS]:
+1. Native-Stack UI-Thread Execution: All transitions run 100% on the native UI thread, independent of JS thread workload.
+2. FlashList Integration: High-performance list virtualization (`@shopify/flash-list`) in `DoctorListScreen` (`estimatedItemSize={250}`) ensures zero frame drops during fast scrolling.
+3. Fast Image Caching: Product and doctor thumbnails use optimized image rendering and memory caching.
+4. React.memo on Common Components: Shared components like `AppHeader`, `BottomSheet`, and `Modal` are wrapped in `React.memo` to eliminate unnecessary re-renders when parent screens update.
+5. useNativeDriver on Animated: SplashScreen uses `useNativeDriver: true` for 60 FPS alpha interpolation.
+
+
+15. DEPENDENCIES
+--------------------------------------------------------------------------------
+Exact Navigation-Related Packages (from package.json):
+
+1. `@react-navigation/native` (^7.3.6)
+   - Purpose: Navigation core, container, routing state, navigation props.
+   - Essential: YES.
+
+2. `@react-navigation/native-stack` (^7.17.8)
+   - Purpose: Native iOS UINavigationController and Android Fragment stack transitions.
+   - Essential: YES (Key driver of native smoothness).
+
+3. `@react-navigation/bottom-tabs` (^7.18.6)
+   - Purpose: Bottom tab navigation with persistent tabs and custom Lucide icons.
+   - Essential: YES.
+
+4. `react-native-screens` (^4.25.2)
+   - Purpose: Native screen management for native-stack.
+   - Essential: YES.
+
+5. `react-native-safe-area-context` (^5.8.0)
+   - Purpose: Inset management for notches, status bars, and home indicators.
+   - Essential: YES.
+
+6. `react-native-gesture-handler` (^3.0.2)
+   - Purpose: Touch and gesture management, swipe gestures.
+   - Essential: YES.
+
+7. `react-native-reanimated` (^4.5.1) & `react-native-worklets-core`
+   - Purpose: Declarative UI thread animations.
+   - Essential: YES.
+
+8. `lucide-react-native` (^1.23.0) & `react-native-svg` (^15.15.5)
+   - Purpose: Tab bar icons and header action icons.
+   - Essential: YES.
+
+9. `zustand` (^5.0.14) & `react-native-mmkv` (^4.3.2)
+   - Purpose: Ultra-fast synchronous state persistence for auth and cart.
+   - Essential: Recommended for instant auth routing.
+
+10. `@tanstack/react-query` (^5.101.2)
+    - Purpose: Screen data caching to prevent empty screen flicker on navigation.
+    - Essential: Recommended for visual smoothness.
+
+
+16. EXACT SOURCE REFERENCES
+--------------------------------------------------------------------------------
+
+Reference 1: Root Navigation Provider
+- FILE: `app/AppProviders.tsx`
+- COMPONENT: `AppProviders`
+- CODE:
+```tsx
+export const AppProviders = ({ children }: { children: ReactNode }) => {
+  return (
+    <GestureHandlerRootView style={styles.container}>
+      <SafeAreaProvider>
+        <ThemeProvider>
+          <QueryClientProvider client={queryClient}>
+            <NavigationContainer>
+              {children}
+            </NavigationContainer>
+          </QueryClientProvider>
+        </ThemeProvider>
+      </SafeAreaProvider>
+    </GestureHandlerRootView>
+  );
+};
+```
+- EXPLANATION: Establishes the provider stack in exact required order: GestureHandler -> SafeArea -> Theme -> QueryClient -> NavigationContainer.
+
+Reference 2: Root Navigator Definition
+- FILE: `navigation/RootNavigator.tsx`
+- COMPONENT: `RootNavigator`
+- CODE:
+```tsx
+const Stack = createNativeStackNavigator<RootStackParamList>();
+export const RootNavigator = () => {
+  return (
+    <Stack.Navigator screenOptions={{ headerShown: false }} initialRouteName="Splash">
+      <Stack.Screen name="Splash" component={SplashScreen} />
+      <Stack.Screen name="Auth" component={AuthNavigator} />
+      <Stack.Screen name="Main" component={MainTabNavigator} />
+    </Stack.Navigator>
+  );
+};
+```
+- EXPLANATION: Native stack navigator with 3 high-level branches.
+
+Reference 3: Main Tab Navigator
+- FILE: `navigation/MainTabNavigator.tsx`
+- COMPONENT: `MainTabNavigator`
+- CODE:
+```tsx
+const Tab = createBottomTabNavigator();
+export const MainTabNavigator = () => (
+  <Tab.Navigator 
+    screenOptions={({ route }) => ({ 
+      headerShown: false,
+      tabBarIcon: ({ color, size }) => {
+        if (route.name === 'HomeTab') return <Home size={size} color={color} />;
+        if (route.name === 'ConsultationTab') return <Stethoscope size={size} color={color} />;
+        if (route.name === 'ShopTab') return <ShoppingBag size={size} color={color} />;
+        if (route.name === 'HealthRecordsTab') return <ClipboardList size={size} color={color} />;
+        if (route.name === 'ProfileTab') return <User size={size} color={color} />;
+        return null;
+      },
+    })}
+  >
+    <Tab.Screen name="HomeTab" component={HomeStack} options={{ title: 'Home' }} />
+    <Tab.Screen name="ConsultationTab" component={ConsultationStack} options={{ title: 'Consult' }} />
+    <Tab.Screen name="ShopTab" component={ShopStack} options={{ title: 'Shop' }} />
+    <Tab.Screen name="HealthRecordsTab" component={HealthRecordsStack} options={{ title: 'Records' }} />
+    <Tab.Screen name="ProfileTab" component={ProfileStack} options={{ title: 'Profile' }} />
+  </Tab.Navigator>
+);
+```
+- EXPLANATION: 5-tab configuration with nested Native Stack Navigators and Lucide icon rendering.
+
+Reference 4: Stack Navigator with Header Customization
+- FILE: `navigation/stacks/ConsultationStack.tsx`
+- COMPONENT: `ConsultationStack`
+- CODE:
+```tsx
+const Stack = createNativeStackNavigator<ConsultationStackParamList>();
+export const ConsultationStack = () => (
+  <Stack.Navigator screenOptions={{ headerShown: true }}>
+    <Stack.Screen name="DoctorList" component={DoctorListScreen} options={{ title: 'Consultation' }} />
+    <Stack.Screen name="DoctorDetails" component={DoctorDetailsScreen} options={{ title: 'Doctor Details' }} />
+    <Stack.Screen name="AvailableSlots" component={AvailableSlotsScreen} options={{ title: 'Available Slots' }} />
+    <Stack.Screen name="BookingConfirmation" component={BookingConfirmationScreen} options={{ title: 'Confirm Booking' }} />
+    <Stack.Screen name="BookingSuccess" component={BookingSuccessScreen} options={{ title: 'Booking Confirmed', headerBackVisible: false }} />
+    <Stack.Screen name="BookingDetails" component={BookingDetailsScreen} options={{ title: 'Booking Details' }} />
+    <Stack.Screen name="MyAppointments" component={MyAppointmentsScreen} options={{ title: 'My Appointments' }} />
+    <Stack.Screen name="VideoConsultation" component={VideoConsultationScreen} options={{ headerShown: false }} />
+  </Stack.Navigator>
+);
+```
+- EXPLANATION: Demonstrates stack with default native header enabled, explicit titles, disabling back button on success screen, and hiding header for full-screen video call.
+
+Reference 5: Auth Navigation Reset
+- FILE: `modules/auth/presentation/screens/SignInScreen.tsx`
+- CODE:
+```tsx
+login('mock-jwt-token-123');
+navigation.reset({ index: 0, routes: [{ name: 'Main' as any }] });
+```
+- EXPLANATION: Performs clean navigation state reset to wipe auth screens from history upon login.
+
+
+17. REUSABLE NAVIGATION BLUEPRINT
+--------------------------------------------------------------------------------
+To reproduce AmrutamApp's navigation behavior in ANY target React Native app:
+
+[BLUEPRINT ARCHITECTURE]:
+1. Root Providers:
+   - Always nest: `GestureHandlerRootView` -> `SafeAreaProvider` -> `ThemeProvider` -> `QueryClientProvider` -> `NavigationContainer`.
+2. Multi-Level Tree:
+   - Root NativeStack (Splash, Auth, Main).
+   - Auth NativeStack (SignIn, SignUp, ForgotPassword, OTP).
+   - Main BottomTabs (Tab1Stack, Tab2Stack, Tab3Stack, Tab4Stack, Tab5Stack).
+   - Each Tab must be its own NativeStack (`createNativeStackNavigator`).
+3. Screen Options Standard:
+   - Root Navigator: `screenOptions={{ headerShown: false }}`
+   - Auth Navigator: `screenOptions={{ headerShown: false }}`
+   - Tab Navigator: `screenOptions={{ headerShown: false }}`
+   - Tab Stack Navigators: `screenOptions={{ headerShown: true }}` for content stacks (e.g. Shop, Consult) or `headerShown: false` where custom headers are preferred (e.g. Profile, Home).
+4. State Transitions:
+   - Splash -> Main or Auth: Use `navigation.replace('Main')` or `navigation.replace('Auth')`.
+   - Login Success: Use `navigation.reset({ index: 0, routes: [{ name: 'Main' }] })`.
+   - Logout: Use `navigation.reset({ index: 0, routes: [{ name: 'Auth' }] })`.
+   - Post-Checkout / Non-reversible flows: Use `navigation.replace('ThankYou', { ... })`.
+5. Cross-Tab Navigation:
+   - To jump from Home to a screen inside another tab:
+     `navigation.navigate('ShopTab', { screen: 'ProductDetails', params: { productId } })`
+
+
+18. PROJECT B MIGRATION PLAN
+--------------------------------------------------------------------------------
+When preparing to apply this architecture to Project B:
+
+Step 1: Dependency Alignment
+- Verify that Project B has `@react-navigation/native`, `@react-navigation/native-stack`, `@react-navigation/bottom-tabs`, `react-native-screens`, `react-native-safe-area-context`, `react-native-gesture-handler`.
+- Ensure `react-native-screens` is properly linked in native Android (`MainActivity.kt` or `MainActivity.java` with `super.onCreate(null)` if needed on older RN) and iOS Podfile.
+
+Step 2: Provider Hierarchy Setup
+- In Project B's root (e.g. `App.tsx` or `AppProviders.tsx`), wrap the app with `GestureHandlerRootView`, `SafeAreaProvider`, and `NavigationContainer`.
+
+Step 3: Navigator Hierarchy Translation
+- Create `navigation/types.ts` defining all StackParamList and TabParamList.
+- Create `RootNavigator.tsx` with Native Stack containing Splash, Auth, and Main.
+- Create `AuthNavigator.tsx` with Native Stack containing Auth screens.
+- Create `MainTabNavigator.tsx` with Bottom Tabs referencing nested Stack Navigators.
+- Wrap each Tab feature area in its own `createNativeStackNavigator`.
+
+Step 4: Auth & Navigation State Migration
+- Migrate login/logout handlers to execute `navigation.reset()` instead of plain `navigation.navigate()`.
+- Update splash screen to use native stack replacement with MMKV / persisted storage.
+
+
+19. ACCEPTANCE CRITERIA
+--------------------------------------------------------------------------------
+Verify the migrated navigation in Project B against the following test checklist:
+
+[ ] Test 1: Splash -> Auth/Main Transition
+    - Action: App cold start.
+    - Expected Behavior: Splash displays full-bleed branding for ~2s with smooth native fade. Replaces root with Auth (if logged out) or Main (if logged in). No white flicker between splash and target.
+
+[ ] Test 2: SignIn -> Home
+    - Action: Complete sign in.
+    - Expected Behavior: Root stack resets to Main. Pressing Android hardware back button does NOT return to the SignIn screen.
+
+[ ] Test 3: Tab Switching (Rapid & Normal)
+    - Action: Tap between Tab 1 (Home), Tab 2 (Consult), Tab 3 (Shop), Tab 4 (Records), Tab 5 (Profile).
+    - Expected Behavior: Instant 60 FPS tab transition without reload or blank frame. Icons update tint color.
+
+[ ] Test 4: Tab State Preservation
+    - Action: Scroll down on DoctorList (Tab 2) or ProductList (Tab 3), switch to Tab 1, and switch back to Tab 2 / Tab 3.
+    - Expected Behavior: Scroll position is exactly preserved. Screen does NOT remount or restart at top.
+
+[ ] Test 5: Stack Push & Pop
+    - Action: In Shop tab, tap Product -> ProductDetails -> Cart -> Checkout.
+    - Expected Behavior: Smooth native right-to-left slide on iOS / native slide-up-fade on Android. Back button pops each screen sequentially.
+
+[ ] Test 6: iOS Swipe Back Gesture
+    - Action: On iOS, swipe from left edge on DoctorDetails or ProductDetails.
+    - Expected Behavior: Interactive pop gesture follows finger smoothly and cancels/completes naturally.
+
+[ ] Test 7: Non-Reversible Screen Navigation
+    - Action: Complete Checkout -> ThankYou screen.
+    - Expected Behavior: ThankYou screen replaces Checkout. Pressing back does not bring user back into the completed checkout form.
+
+[ ] Test 8: Cross-Tab Deep Navigation
+    - Action: From HomeDashboard, tap a featured product or consultation card.
+    - Expected Behavior: Tab switches to ShopTab or ConsultationTab and pushes the target detail screen onto that tab's stack.
+
+[ ] Test 9: Modal / BottomSheet
+    - Action: Open BottomSheet or Modal dialog.
+    - Expected Behavior: Backdrop fades in (`rgba(0,0,0,0.5)`), bottom sheet slides up smoothly. Tapping backdrop dismisses overlay.
+
+[ ] Test 10: Logout Flow
+    - Action: Tap Logout in Profile tab.
+    - Expected Behavior: Zustand auth store cleared, navigation resets to Auth. Pressing back exits the app or stays on Auth; does not navigate back to Profile.
+
+================================================================================
+END OF NAVIGATION SPECIFICATION
+================================================================================
